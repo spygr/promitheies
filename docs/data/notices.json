@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T16:14:55+00:00",
+ "generated": "2026-11-29T12:39:07+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -12,128 +12,20 @@
   {
    "name": "ΚΗΜΔΗΣ",
    "ok": false,
-   "count": 1,
+   "count": 0,
    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "fetched": 101,
+   "fetched": 0,
    "terms": {
     "notice/ΠΕΑ": {
-     "pages": 1,
-     "first": "2026-11-23",
-     "last": "2026-09-16"
-    },
-    "notice/ενεργειακό πιστοποιητικό": {
      "pages": 0
-    },
-    "notice/ενεργειακά πιστοποιητικά": {
-     "pages": 0
-    },
-    "notice/ενεργειακών πιστοποιητικών": {
-     "pages": 1,
-     "first": "2026-09-11",
-     "last": "2026-09-11"
-    },
-    "notice/πιστοποιητικά ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "notice/πιστοποιητικό ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "notice/ΥΔΕ": {
-     "pages": 1,
-     "first": "2026-11-27",
-     "last": "2026-08-27"
     }
-   },
-   "sample": "{\"title\": \"Προμήθεια ειδών καθαριότητας για τις ανάγκες του ΠΕΑΚ ΠΑΤΡΑΣ\", \"referenceNumber\": \"26PROC020261260\", \"signedDate\": \"2026-05-28T00:00:00\", \"publishedDate\": null, \"finalSubmissionDate\": \"2026-06-05T00:00:00\", \"submissionDate\": \"2026-11-23T15:18:18.142\", \"lastUpdateDate\": null, \"cancelled\": false, \"cancellationDate\": null, \"cancellationType\": null, \"cancellationReason\": null, \"cancellationADA\": null, \"amendPreviousNotice\": false, \"amendedNoticeADAM\": null, \"frameworkAgreementNoticeADAM\": null, \"protocolNumber\": \"474\", \"authorEmail\": null, \"aaht\": \"1020.E00763.0001\", \"biddingWebsite\": null, \"organizationVatNumber\": \"099517192\", \"greekOrganizationVatNumber\": null, \"budget\": null, \"comm",
-   "keys": [
-    "title",
-    "referenceNumber",
-    "signedDate",
-    "publishedDate",
-    "finalSubmissionDate",
-    "submissionDate",
-    "lastUpdateDate",
-    "cancelled",
-    "cancellationDate",
-    "cancellationType",
-    "cancellationReason",
-    "cancellationADA",
-    "amendPreviousNotice",
-    "amendedNoticeADAM",
-    "frameworkAgreementNoticeADAM",
-    "protocolNumber",
-    "authorEmail",
-    "aaht",
-    "biddingWebsite",
-    "organizationVatNumber",
-    "greekOrganizationVatNumber",
-    "budget",
-    "commitmentNo",
-    "relatedNoticeADAM",
-    "numberOfSections",
-    "nutsCode",
-    "nutsCity",
-    "nutsPostalCode",
-    "nutsCountry",
-    "assignedContract",
-    "socialContract",
-    "centralGovernmentAuthority",
-    "contractingData",
-    "fundingDetails",
-    "systemicNumbers",
-    "approvedRequests",
-    "contractingAuthorities",
-    "nutsCodes",
-    "organization",
-    "typeOfProcedure",
-    "contractType",
-    "awardProcedure",
-    "centralizedMarkets",
-    "legalContext",
-    "conductingProceedings",
-    "digitalPlatform",
-    "criteriaCode",
-    "classificationOfPublicLawOrganization",
-    "noticeType",
-    "contractingAuthorityActivity",
-    "contractDuration",
-    "contractDurationUnitOfMeasure",
-    "totalCostWithVAT",
-    "totalCostWithoutVAT",
-    "objectDetails",
-    "additionalContractTypes",
-    "mixedContract",
-    "offersValidTime",
-    "offersValidTimeUnitOfMeasure",
-    "maxNumberOfContractors",
-    "optionRight",
-    "optionRightDescription",
-    "abortReason",
-    "auctionRefNo",
-    "amendsNoticeRefNo",
-    "ada",
-    "diavgeiaLink",
-    "documentLink",
-    "thematicCategory",
-    "revoked",
-    "revocationReason",
-    "version",
-    "diavgeiaErrorCode",
-    "diavgeiaErrorMessage",
-    "revocationStatus",
-    "exceptions"
-   ],
-   "newest": "2026-11-27",
-   "not_found": 4,
-   "rejected_recent": [
-    "«ΠΡΟΜΗΘΕΙΑ ΧΡΩΜΑΤΩΝ, ΣΙΔΗΡΙΚΩΝ ΚΑΙ ΛΟΙΠΩΝ ΕΞΑΡΤΗΜΑΤΩΝ Δ.Ε. ΚΑΠΑΝΔΡΙΤΙΟΥ, Δ.Ε. ΠΟΛΥΔΕΝΔΡΙΟΥ, Δ.Ε. ΑΦΙ"
-   ]
+   }
   },
   {
    "name": "Διαύγεια",
    "ok": true,
    "count": 0,
-   "fetched": 144,
+   "fetched": 78,
    "sample": "{\"protocolNumber\": \"25506\", \"adam\": null, \"subject\": \"ΠΑΡΑΚΟΛΟΥΘΗΣΗ ΣΥΜΒΑΣΗΣ ΕΡΓΑΣΙΑΣ – ΟΡΙΣΜΟΣ ΕΠΟΠΤΗ ΥΠΗΡΕΣΙΕΣ ΣΥΜΒΟΥΛΟΥ ΕΚΔΟΣΗΣ ΠΙΣΤΟΠΟΙΗΤΙΚΩΝ ΕΝΕΡΓΕΙΑΚΗΣ ΑΠΟΔΟΣΗΣ (ΠΕΑ) ΔΗΜΟΤΙΚΩΝ ΚΤΙΡΙΩΝ ΔΗΜΟΥ ΝΑΥΠΑΚΤΙΑΣ\", \"issueDate\": 1795737600000, \"organizationId\": \"6205\", \"signerIds\": [\"100098376\"], \"unitIds\": [\"78813\"], \"decisionTypeId\": \"2.4.7.1\", \"thematicCategoryIds\": [\"10004\"], \"extraFieldValues\": {\"kanonistikipraxitype\": \"Πράξη Οργάνου Διοίκησης ΟΤΑ Α’ και Β’ Βαθμού (και εποπτευόμενων φορέων τους)\", \"kanonistikiPraxiPublishMedium\": \"στο κατάστημα της υπηρεσίας\", \"fek\": null, \"relatedDecisions\": [], \"documentType\": \"ΠΡΑΞΗ\", \"co_competent\": null}, \"privateData\": true, \"ada\": \"65ΟΥΩΚΓ-ΙΚΓ\", \"publi",
    "keys": [
     "protocolNumber",
