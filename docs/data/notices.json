@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T03:10:40+00:00",
+ "generated": "2026-12-03T09:09:40+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -201,7 +201,7 @@
    "name": "Διαύγεια",
    "ok": true,
    "count": 4,
-   "fetched": 125,
+   "fetched": 132,
    "sample": "{\"protocolNumber\": \"38679\", \"adam\": null, \"subject\": \"ΒΕΒΑΙΩΣΗ ΠΟΛΥΕΤΟΥΣ ΥΠΟΧΡΕΩΣΗΣ - ΥΠΗΡΕΣΙΑ ΕΚΔΟΣΗΣ ΠΕΑ ΓΙΑ ΜΙΣΘΩΣΗ ΚΥΛΙΚΕΙΩΝ ΣΧΟΛΙΚΩΝ ΜΟΝΑΔΩΝ\", \"issueDate\": 1796169600000, \"organizationId\": \"6119\", \"signerIds\": [\"110035\"], \"unitIds\": [\"78271\"], \"decisionTypeId\": \"Α.2\", \"thematicCategoryIds\": [\"20\"], \"extraFieldValues\": {\"fek\": {}, \"kanonistikipraxiaa\": null, \"kanonistikipraxitype\": null, \"co_competent\": null, \"relatedDecisions\": [], \"documentType\": \"ΠΡΑΞΗ\"}, \"privateData\": false, \"ada\": \"6Τ5ΕΩΡΖ-Ω00\", \"publishTimestamp\": 1796200379653, \"submissionTimestamp\": 1796200490148, \"versionId\": \"122bbe1a-d14b-40ed-a947-f636106a12ab\", \"status\": \"PUBLISHED\", \"url\": \"https://diavgeia.gov.gr/luminapi",
    "keys": [
     "protocolNumber",
