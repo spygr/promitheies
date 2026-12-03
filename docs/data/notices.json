@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T04:36:38+00:00",
+ "generated": "2026-12-03T03:10:40+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -13,12 +13,12 @@
    "name": "ΚΗΜΔΗΣ",
    "ok": true,
    "count": 8,
-   "fetched": 377,
+   "fetched": 461,
    "terms": {
     "notice/ΠΕΑ": {
-     "pages": 1,
-     "first": "2026-11-23",
-     "last": "2026-09-16"
+     "pages": 2,
+     "first": "2026-12-02",
+     "last": "2026-06-09"
     },
     "notice/ενεργειακό πιστοποιητικό": {
      "pages": 0
@@ -64,9 +64,9 @@
      "last": "2026-07-29"
     },
     "auction/ΠΕΑ": {
-     "pages": 1,
-     "first": "2026-11-26",
-     "last": "2026-09-07"
+     "pages": 2,
+     "first": "2026-12-02",
+     "last": "2026-07-09"
     },
     "auction/ενεργειακό πιστοποιητικό": {
      "pages": 0
@@ -110,7 +110,7 @@
      "last": "2026-06-11"
     }
    },
-   "sample": "{\"title\": \"Προμήθεια ειδών καθαριότητας για τις ανάγκες του ΠΕΑΚ ΠΑΤΡΑΣ\", \"referenceNumber\": \"26PROC020261260\", \"signedDate\": \"2026-05-28T00:00:00\", \"publishedDate\": null, \"finalSubmissionDate\": \"2026-06-05T00:00:00\", \"submissionDate\": \"2026-11-23T15:18:18.142\", \"lastUpdateDate\": null, \"cancelled\": false, \"cancellationDate\": null, \"cancellationType\": null, \"cancellationReason\": null, \"cancellationADA\": null, \"amendPreviousNotice\": false, \"amendedNoticeADAM\": null, \"frameworkAgreementNoticeADAM\": null, \"protocolNumber\": \"474\", \"authorEmail\": null, \"aaht\": \"1020.E00763.0001\", \"biddingWebsite\": null, \"organizationVatNumber\": \"099517192\", \"greekOrganizationVatNumber\": null, \"budget\": null, \"comm",
+   "sample": "{\"title\": \"Προμήθεια εκτυπωτικού χαρτιού και χαρτικών ειδών καθαριότητας, για τις ανάγκες του ΠΕΑΚ ΠΑΤΡΑΣ\", \"referenceNumber\": \"26PROC020337498\", \"signedDate\": \"2026-05-25T00:00:00\", \"publishedDate\": null, \"finalSubmissionDate\": \"2026-06-01T00:00:00\", \"submissionDate\": \"2026-12-02T13:40:51.564\", \"lastUpdateDate\": null, \"cancelled\": false, \"cancellationDate\": null, \"cancellationType\": null, \"cancellationReason\": null, \"cancellationADA\": null, \"amendPreviousNotice\": false, \"amendedNoticeADAM\": null, \"frameworkAgreementNoticeADAM\": null, \"protocolNumber\": \"462\", \"authorEmail\": null, \"aaht\": \"1020.E00763.0001\", \"biddingWebsite\": null, \"organizationVatNumber\": \"099517192\", \"greekOrganizationVatNu",
    "keys": [
     "title",
     "referenceNumber",
@@ -189,15 +189,20 @@
     "revocationStatus",
     "exceptions"
    ],
-   "newest": "2026-12-01",
+   "newest": "2026-12-02",
+   "rejected_recent": [
+    "Προμήθεια εκτυπωτικού χαρτιού και χαρτικών ειδών καθαριότητας, για τις ανάγκες του ΠΕΑΚ ΠΑΤΡΑΣ",
+    "Έγκριση αποτελεσμάτων της υπ. αριθμ. πρωτ. ΜΘ10 (Πρ.1865) 64531/01-12-2026 πρόσκλησης υποβολής προσφ",
+    "ΑΠΟΦΑΣΗ ΑΠΕΥΘΕΙΑΣ ΑΝΑΘΕΣΗΣ ΓΙΑ ΣΥΝΑΨΗ ΣΥΜΒΑΣΗΣ ΜΕ ΠΑΙΔΟΨΥΧΙΑΤΡΟ- ΕΠΙΣΤΗΜΟΝΙΚΑ ΥΠΕΥΘΥΝΟ ΓΙΑ ΤΙΣ ΑΝΑΓΚ"
+   ],
    "not_found": 14
   },
   {
    "name": "Διαύγεια",
    "ok": true,
-   "count": 1,
-   "fetched": 66,
-   "sample": "{\"protocolNumber\": \"Α.Π. 33η/30-11-2026 4ο ΘΕΜΑ\", \"adam\": null, \"subject\": \"Παροχή υπηρεσιών Μηχανολόγου Μηχανικού κατά το έτος 2027 για την έκδοση Πιστοποιητικών Ενεργειακής Απόδοσης (ΠΕΑ), τη σύνταξη Μελέτης Πυροπροστασίας και την πλήρη διεκπεραίωση έγκρισης/αδειοδότησης από την αρμόδια Πυροσβεστική Υπηρεσία για κτίσματα στα ακίνητα του Κ.Κ.Π.Π.Δ.Μ.\", \"issueDate\": 1795996800000, \"organizationId\": \"99221640\", \"signerIds\": [\"114365\"], \"unitIds\": [\"88520\"], \"decisionTypeId\": \"Δ.1\", \"thematicCategoryIds\": [\"20\", \"24\"], \"extraFieldValues\": {\"person\": [], \"awardAmount\": {\"currency\": \"EUR\"}, \"assignmentType\": \"Υπηρεσίες\", \"cpv\": null, \"textRelatedADA\": null, \"relatedDecisions\": [], \"documentType\"",
+   "count": 4,
+   "fetched": 125,
+   "sample": "{\"protocolNumber\": \"38679\", \"adam\": null, \"subject\": \"ΒΕΒΑΙΩΣΗ ΠΟΛΥΕΤΟΥΣ ΥΠΟΧΡΕΩΣΗΣ - ΥΠΗΡΕΣΙΑ ΕΚΔΟΣΗΣ ΠΕΑ ΓΙΑ ΜΙΣΘΩΣΗ ΚΥΛΙΚΕΙΩΝ ΣΧΟΛΙΚΩΝ ΜΟΝΑΔΩΝ\", \"issueDate\": 1796169600000, \"organizationId\": \"6119\", \"signerIds\": [\"110035\"], \"unitIds\": [\"78271\"], \"decisionTypeId\": \"Α.2\", \"thematicCategoryIds\": [\"20\"], \"extraFieldValues\": {\"fek\": {}, \"kanonistikipraxiaa\": null, \"kanonistikipraxitype\": null, \"co_competent\": null, \"relatedDecisions\": [], \"documentType\": \"ΠΡΑΞΗ\"}, \"privateData\": false, \"ada\": \"6Τ5ΕΩΡΖ-Ω00\", \"publishTimestamp\": 1796200379653, \"submissionTimestamp\": 1796200490148, \"versionId\": \"122bbe1a-d14b-40ed-a947-f636106a12ab\", \"status\": \"PUBLISHED\", \"url\": \"https://diavgeia.gov.gr/luminapi",
    "keys": [
     "protocolNumber",
     "adam",
@@ -225,6 +230,19 @@
   }
  ],
  "notices": [
+  {
+   "id": "diavgeia:9ΔΒΧΟΡΛΟ-ΜΨ7",
+   "source": "Διαύγεια",
+   "title": "Πρόσκληση υποβολής προσφοράς για την παροχή υπηρεσιών τεχνικού συμβούλου για την υποστήριξη της τεχνικής αξιολόγησης του διαγωνισμού ΤΔ-039/26 με αντικείμενο την Προμήθεια και εγκατάσταση φωτοβολταϊκού συστήματος με τη μορφή Net Billing\r\nΣΧΕΤΙΚΑ: 1) MR-570143",
+   "org": "ΣΤΑΘΕΡΕΣ ΣΥΓΚΟΙΝΩΝΙΕΣ Α.Ε. (ΣΤΑΣΥ)",
+   "date": "2026-12-02",
+   "url": "https://diavgeia.gov.gr/doc/9ΔΒΧΟΡΛΟ-ΜΨ7",
+   "ref": "9ΔΒΧΟΡΛΟ-ΜΨ7",
+   "matched": [
+    "φωτοβολταϊκ*"
+   ],
+   "first_seen": "2026-12-03T03:10:40+00:00"
+  },
   {
    "id": "kimdis:notice:26PROC020327913",
    "source": "ΚΗΜΔΗΣ",
