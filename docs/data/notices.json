@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T09:09:40+00:00",
+ "generated": "2026-12-04T04:49:47+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -12,8 +12,8 @@
   {
    "name": "ΚΗΜΔΗΣ",
    "ok": true,
-   "count": 8,
-   "fetched": 461,
+   "count": 5,
+   "fetched": 463,
    "terms": {
     "notice/ΠΕΑ": {
      "pages": 2,
@@ -85,7 +85,7 @@
     },
     "auction/ΥΔΕ": {
      "pages": 2,
-     "first": "2026-12-01",
+     "first": "2026-12-03",
      "last": "2026-06-08"
     },
     "auction/υπεύθυνη δήλωση ηλεκτρολόγου": {
@@ -106,7 +106,7 @@
     },
     "auction/φωτοβολταϊκών": {
      "pages": 1,
-     "first": "2026-11-20",
+     "first": "2026-12-03",
      "last": "2026-06-11"
     }
    },
@@ -189,20 +189,21 @@
     "revocationStatus",
     "exceptions"
    ],
-   "newest": "2026-12-02",
+   "newest": "2026-12-03",
    "rejected_recent": [
     "Προμήθεια εκτυπωτικού χαρτιού και χαρτικών ειδών καθαριότητας, για τις ανάγκες του ΠΕΑΚ ΠΑΤΡΑΣ",
     "Έγκριση αποτελεσμάτων της υπ. αριθμ. πρωτ. ΜΘ10 (Πρ.1865) 64531/01-12-2026 πρόσκλησης υποβολής προσφ",
-    "ΑΠΟΦΑΣΗ ΑΠΕΥΘΕΙΑΣ ΑΝΑΘΕΣΗΣ ΓΙΑ ΣΥΝΑΨΗ ΣΥΜΒΑΣΗΣ ΜΕ ΠΑΙΔΟΨΥΧΙΑΤΡΟ- ΕΠΙΣΤΗΜΟΝΙΚΑ ΥΠΕΥΘΥΝΟ ΓΙΑ ΤΙΣ ΑΝΑΓΚ"
+    "ΑΠΟΦΑΣΗ ΑΠΕΥΘΕΙΑΣ ΑΝΑΘΕΣΗΣ ΓΙΑ ΣΥΝΑΨΗ ΣΥΜΒΑΣΗΣ ΜΕ ΠΑΙΔΟΨΥΧΙΑΤΡΟ- ΕΠΙΣΤΗΜΟΝΙΚΑ ΥΠΕΥΘΥΝΟ ΓΙΑ ΤΙΣ ΑΝΑΓΚ",
+    "Απευθείας ανάθεση για την   «ΠΡΟΜΗΘΕΙΑ ΧΡΩΜΑΤΩΝ, ΣΙΔΗΡΙΚΩΝ ΚΑΙ ΛΟΙΠΩΝ ΕΞΑΡΤΗΜΑΤΩΝ Δ.Ε. ΚΑΠΑΝΔΡΙΤΙΟΥ,"
    ],
-   "not_found": 14
+   "not_found": 15
   },
   {
    "name": "Διαύγεια",
    "ok": true,
    "count": 4,
-   "fetched": 132,
-   "sample": "{\"protocolNumber\": \"38679\", \"adam\": null, \"subject\": \"ΒΕΒΑΙΩΣΗ ΠΟΛΥΕΤΟΥΣ ΥΠΟΧΡΕΩΣΗΣ - ΥΠΗΡΕΣΙΑ ΕΚΔΟΣΗΣ ΠΕΑ ΓΙΑ ΜΙΣΘΩΣΗ ΚΥΛΙΚΕΙΩΝ ΣΧΟΛΙΚΩΝ ΜΟΝΑΔΩΝ\", \"issueDate\": 1796169600000, \"organizationId\": \"6119\", \"signerIds\": [\"110035\"], \"unitIds\": [\"78271\"], \"decisionTypeId\": \"Α.2\", \"thematicCategoryIds\": [\"20\"], \"extraFieldValues\": {\"fek\": {}, \"kanonistikipraxiaa\": null, \"kanonistikipraxitype\": null, \"co_competent\": null, \"relatedDecisions\": [], \"documentType\": \"ΠΡΑΞΗ\"}, \"privateData\": false, \"ada\": \"6Τ5ΕΩΡΖ-Ω00\", \"publishTimestamp\": 1796200379653, \"submissionTimestamp\": 1796200490148, \"versionId\": \"122bbe1a-d14b-40ed-a947-f636106a12ab\", \"status\": \"PUBLISHED\", \"url\": \"https://diavgeia.gov.gr/luminapi",
+   "fetched": 144,
+   "sample": "{\"protocolNumber\": \"38811\", \"adam\": null, \"subject\": \"ΠΟΛΥΕΤΗΣ ΕΓΚΡΙΣΗ \\\"ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΑΣ ΕΝΕΡΓΕΙΑΚΗΣ ΕΠΙΘΕΩΡΗΣΗΣ ΚΑΙ ΕΚΔΟΣΗΣ ΠΕΑ ΓΙΑ ΤΑ ΣΧΟΛΙΚΑ ΚΥΛΙΚΕΙΑ ΤΟΥ ΔΗΜΟΥ ΙΕΡΑΣ ΠΟΛΗΣ ΜΕΣΟΛΟΓΓΙΟΥ\\\"\", \"issueDate\": 1796162400000, \"organizationId\": \"6119\", \"signerIds\": [\"100090166\"], \"unitIds\": [\"78271\"], \"decisionTypeId\": \"Β.1.3\", \"thematicCategoryIds\": [\"10004\"], \"extraFieldValues\": {\"financialYear\": 2026, \"budgettype\": \"Τακτικός Προϋπολογισμός\", \"entryNumber\": null, \"partialead\": false, \"recalledExpenseDecision\": null, \"amountWithVAT\": {\"amount\": 1488.0, \"currency\": \"EUR\"}, \"amountWithKae\": null, \"relatedPartialADA\": null, \"relatedDecisions\": null, \"documentType\": \"ΠΡΑΞΗ\", \"adam\": \"26REQ020352466\", ",
    "keys": [
     "protocolNumber",
     "adam",
@@ -230,6 +231,19 @@
   }
  ],
  "notices": [
+  {
+   "id": "kimdis:auction:26AWRD020350578",
+   "source": "ΚΗΜΔΗΣ",
+   "title": "ΑΠΟΦΑΣΗ ΑΠΕΥΘΕΙΑΣ ΑΝΑΘΕΣΗΣ ΠΡΟΜΗΘΕΙΑΣ ΠΑΝΕΛ ΦΩΤΟΒΟΛΤΑΙΚΩΝ",
+   "org": "ΔΗΜΟΣ ΑΜΑΡΟΥΣΙΟΥ",
+   "date": "2026-12-03",
+   "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml",
+   "ref": "26AWRD020350578",
+   "matched": [
+    "φωτοβολταϊκ*"
+   ],
+   "first_seen": "2026-12-04T04:49:47+00:00"
+  },
   {
    "id": "diavgeia:9ΔΒΧΟΡΛΟ-ΜΨ7",
    "source": "Διαύγεια",
