@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T16:01:59+00:00",
+ "generated": "2026-12-05T12:38:35+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -11,22 +11,205 @@
  "sources": [
   {
    "name": "ΚΗΜΔΗΣ",
-   "ok": false,
-   "count": 0,
-   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "fetched": 0,
+   "ok": true,
+   "count": 2,
+   "fetched": 419,
    "terms": {
     "notice/ΠΕΑ": {
+     "pages": 2,
+     "first": "2026-12-04",
+     "last": "2026-06-09"
+    },
+    "notice/ενεργειακό πιστοποιητικό": {
      "pages": 0
+    },
+    "notice/ενεργειακά πιστοποιητικά": {
+     "pages": 0
+    },
+    "notice/ενεργειακών πιστοποιητικών": {
+     "pages": 1,
+     "first": "2026-09-11",
+     "last": "2026-09-11"
+    },
+    "notice/πιστοποιητικά ενεργειακής απόδοσης": {
+     "pages": 0
+    },
+    "notice/πιστοποιητικό ενεργειακής απόδοσης": {
+     "pages": 0
+    },
+    "notice/ΥΔΕ": {
+     "pages": 1,
+     "first": "2026-12-01",
+     "last": "2026-09-04"
+    },
+    "notice/υπεύθυνη δήλωση ηλεκτρολόγου": {
+     "pages": 0
+    },
+    "notice/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
+     "pages": 0
+    },
+    "notice/φωτοβολταϊκά": {
+     "pages": 1,
+     "first": "2026-11-20",
+     "last": "2026-07-13"
+    },
+    "notice/φωτοβολταϊκό": {
+     "pages": 1,
+     "first": "2026-11-23",
+     "last": "2026-06-15"
+    },
+    "notice/φωτοβολταϊκών": {
+     "pages": 1,
+     "first": "2026-11-27",
+     "last": "2026-07-29"
+    },
+    "auction/ΠΕΑ": {
+     "pages": 2,
+     "first": "2026-12-04",
+     "last": "2026-07-10"
+    },
+    "auction/ενεργειακό πιστοποιητικό": {
+     "pages": 0
+    },
+    "auction/ενεργειακά πιστοποιητικά": {
+     "pages": 0
+    },
+    "auction/ενεργειακών πιστοποιητικών": {
+     "pages": 0
+    },
+    "auction/πιστοποιητικά ενεργειακής απόδοσης": {
+     "pages": 0
+    },
+    "auction/πιστοποιητικό ενεργειακής απόδοσης": {
+     "pages": 0
+    },
+    "auction/ΥΔΕ": {
+     "pages": 2,
+     "first": "2026-12-03",
+     "last": "2026-06-08"
+    },
+    "auction/υπεύθυνη δήλωση ηλεκτρολόγου": {
+     "pages": 0
+    },
+    "auction/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
+     "pages": 0
+    },
+    "auction/φωτοβολταϊκά": {
+     "pages": 1,
+     "first": "2026-09-01",
+     "last": "2026-07-21"
+    },
+    "auction/φωτοβολταϊκό": {
+     "pages": 1,
+     "first": "2026-12-01",
+     "last": "2026-06-30"
+    },
+    "auction/φωτοβολταϊκών": {
+     "pages": 1,
+     "first": "2026-12-03",
+     "last": "2026-06-11"
     }
-   }
+   },
+   "sample": "{\"title\": \"ΠΡΟΣΚΛΗΣΗ Παροχή Υπηρεσίας Ενεργειακής Επιθεώρησης και Έκδοσης ΠΕΑ για τα Σχολικά Κυλικεία του Δήμου Ιεράς Πόλης Μεσολογγίου\", \"referenceNumber\": \"26PROC020362919\", \"signedDate\": \"2026-12-04T00:00:00\", \"publishedDate\": null, \"finalSubmissionDate\": \"2026-12-09T11:00:00\", \"submissionDate\": \"2026-12-04T15:33:48.72\", \"lastUpdateDate\": null, \"cancelled\": false, \"cancellationDate\": null, \"cancellationType\": null, \"cancellationReason\": null, \"cancellationADA\": null, \"amendPreviousNotice\": false, \"amendedNoticeADAM\": null, \"frameworkAgreementNoticeADAM\": null, \"protocolNumber\": \"39053\", \"authorEmail\": null, \"aaht\": \"1007.E83801.0001\", \"biddingWebsite\": null, \"organizationVatNumber\": \"9985",
+   "keys": [
+    "title",
+    "referenceNumber",
+    "signedDate",
+    "publishedDate",
+    "finalSubmissionDate",
+    "submissionDate",
+    "lastUpdateDate",
+    "cancelled",
+    "cancellationDate",
+    "cancellationType",
+    "cancellationReason",
+    "cancellationADA",
+    "amendPreviousNotice",
+    "amendedNoticeADAM",
+    "frameworkAgreementNoticeADAM",
+    "protocolNumber",
+    "authorEmail",
+    "aaht",
+    "biddingWebsite",
+    "organizationVatNumber",
+    "greekOrganizationVatNumber",
+    "budget",
+    "commitmentNo",
+    "relatedNoticeADAM",
+    "numberOfSections",
+    "nutsCode",
+    "nutsCity",
+    "nutsPostalCode",
+    "nutsCountry",
+    "assignedContract",
+    "socialContract",
+    "centralGovernmentAuthority",
+    "contractingData",
+    "fundingDetails",
+    "systemicNumbers",
+    "approvedRequests",
+    "contractingAuthorities",
+    "nutsCodes",
+    "organization",
+    "typeOfProcedure",
+    "contractType",
+    "awardProcedure",
+    "centralizedMarkets",
+    "legalContext",
+    "conductingProceedings",
+    "digitalPlatform",
+    "criteriaCode",
+    "classificationOfPublicLawOrganization",
+    "noticeType",
+    "contractingAuthorityActivity",
+    "contractDuration",
+    "contractDurationUnitOfMeasure",
+    "totalCostWithVAT",
+    "totalCostWithoutVAT",
+    "objectDetails",
+    "additionalContractTypes",
+    "mixedContract",
+    "offersValidTime",
+    "offersValidTimeUnitOfMeasure",
+    "maxNumberOfContractors",
+    "optionRight",
+    "optionRightDescription",
+    "abortReason",
+    "auctionRefNo",
+    "amendsNoticeRefNo",
+    "ada",
+    "diavgeiaLink",
+    "documentLink",
+    "thematicCategory",
+    "revoked",
+    "revocationReason",
+    "version",
+    "diavgeiaErrorCode",
+    "diavgeiaErrorMessage",
+    "revocationStatus",
+    "exceptions"
+   ],
+   "newest": "2026-12-04",
+   "rejected_recent": [
+    "Δαπάνες Προμηθειών (Πρόσκληση Υποβολής Προσφοράς 108/26 για την Προμήθεια Μηχανογραφικού Εξοπλισμού ",
+    "Δαπάνες Προμηθειών (Πρόσκληση Υποβολής Προσφοράς για Διενέργεια Εργασιών Χάραξης και Οριοθέτησης Φωτ",
+    "Δαπάνες Προμηθειών (Πρόσκληση Υποβολής Προσφοράς για Διενέργεια Εργασιών Συντήρησης Μετασχηματιστών ",
+    "Δαπάνες Προμηθειών (Πρόσκληση Υποβολής Προσφοράς για Διενέργεια Εργασιών Ασφαλτόστρωσης χώρου Στάθμε",
+    "Δαπάνες Προμηθειών (Πρόσκληση Υποβολής Προσφοράς για Διενέργεια Εργασιών Ανακαίνισης Οικημάτων ΣΕΑΑΥ",
+    "Προμήθεια εκτυπωτικού χαρτιού και χαρτικών ειδών καθαριότητας, για τις ανάγκες του ΠΕΑΚ ΠΑΤΡΑΣ",
+    "ΑΝΑΘΕΣΗ ΓΙΑ ΝΑΥΑΓΟΣΩΣΤΗ ΣΤΟ ΚΟΛΥΜΒΗΤΗΡΙΟ ΤΟΥ ΠΕΑΚΙ ΙΩΑΝΝΙΝΩΝ ",
+    "Έγκριση αποτελεσμάτων της υπ. αριθμ. πρωτ. ΜΘ10 (Πρ.1865) 64531/01-12-2026 πρόσκλησης υποβολής προσφ",
+    "ΑΠΟΦΑΣΗ ΑΠΕΥΘΕΙΑΣ ΑΝΑΘΕΣΗΣ ΓΙΑ ΣΥΝΑΨΗ ΣΥΜΒΑΣΗΣ ΜΕ ΠΑΙΔΟΨΥΧΙΑΤΡΟ- ΕΠΙΣΤΗΜΟΝΙΚΑ ΥΠΕΥΘΥΝΟ ΓΙΑ ΤΙΣ ΑΝΑΓΚ",
+    "Απευθείας ανάθεση για την   «ΠΡΟΜΗΘΕΙΑ ΧΡΩΜΑΤΩΝ, ΣΙΔΗΡΙΚΩΝ ΚΑΙ ΛΟΙΠΩΝ ΕΞΑΡΤΗΜΑΤΩΝ Δ.Ε. ΚΑΠΑΝΔΡΙΤΙΟΥ,"
+   ],
+   "not_found": 14
   },
   {
    "name": "Διαύγεια",
    "ok": true,
-   "count": 4,
-   "fetched": 162,
-   "sample": "{\"protocolNumber\": \"0\", \"adam\": null, \"subject\": \"Ανάθεση παροχής υπηρεσιών για την έκδοση ΥΔΕ-ΠΕΑ και πυρασφάλεις δημοτικών κτιρίων \", \"issueDate\": 1796335200000, \"organizationId\": \"6295\", \"signerIds\": [\"100012721\"], \"unitIds\": [\"92783\"], \"decisionTypeId\": \"Β.2.2\", \"thematicCategoryIds\": [\"20\"], \"extraFieldValues\": {\"org\": null, \"skipVatReason\": null, \"sponsor\": [{\"expenseAmount\": {\"amount\": 12400.0, \"currency\": \"EUR\"}, \"sponsorAFMName\": {\"afm\": \"800745301\", \"afmType\": \"EL\", \"afmCountry\": \"\", \"name\": \"ΠΑΝΤΟΣ ΒΑΙΟΣ ΙΚΕ\", \"noVATOrg\": null}}], \"relatedEkgrisiDapanis\": null, \"relatedDecisions\": null, \"documentType\": \"ΠΡΑΞΗ\", \"adam\": \"26PAY020354012\", \"decisionDocumentHash\": \"de6748f2acd60605b66",
+   "count": 3,
+   "fetched": 152,
+   "sample": "{\"protocolNumber\": \"415097/16546\", \"adam\": null, \"subject\": \"Συγκρότηση Πρωτοβάθμιας τριμελούς Επιτροπής Αναγνώρισης (ΠΕΑ) Ομάδων Παραγωγών (Ομ. Π.), Οργανώσεων Παραγωγών (Ο.Π) και Ενώσεων Οργανώσεων Παραγωγών (Ε.Ο.Π.)\", \"issueDate\": 1796342400000, \"organizationId\": \"5001\", \"signerIds\": [\"100006485\"], \"unitIds\": [\"100106225\"], \"decisionTypeId\": \"2.4.7.1\", \"thematicCategoryIds\": [\"56\"], \"extraFieldValues\": {\"kanonistikipraxitype\": null, \"kanonistikiPraxiPublishMedium\": null, \"fek\": null, \"relatedDecisions\": [], \"documentType\": \"ΠΡΑΞΗ\", \"co_competent\": null}, \"privateData\": false, \"ada\": \"90Φ97ΛΒ-Ι5Χ\", \"publishTimestamp\": 1796371674822, \"submissionTimestamp\": 1796371674822, \"versionId\": \"c8df0",
    "keys": [
     "protocolNumber",
     "adam",
@@ -54,6 +237,19 @@
   }
  ],
  "notices": [
+  {
+   "id": "kimdis:notice:26PROC020362919",
+   "source": "ΚΗΜΔΗΣ",
+   "title": "ΠΡΟΣΚΛΗΣΗ Παροχή Υπηρεσίας Ενεργειακής Επιθεώρησης και Έκδοσης ΠΕΑ για τα Σχολικά Κυλικεία του Δήμου Ιεράς Πόλης Μεσολογγίου",
+   "org": "ΔΗΜΟΣ ΙΕΡΑΣ ΠΟΛΗΣ ΜΕΣΟΛΟΓΓΙΟΥ",
+   "date": "2026-12-04",
+   "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml",
+   "ref": "26PROC020362919",
+   "matched": [
+    "ΠΕΑ"
+   ],
+   "first_seen": "2026-12-05T12:38:35+00:00"
+  },
   {
    "id": "kimdis:auction:26AWRD020350578",
    "source": "ΚΗΜΔΗΣ",
