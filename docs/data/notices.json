@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T20:50:58+00:00",
+ "generated": "2026-12-08T14:55:20+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -13,12 +13,12 @@
    "name": "ΚΗΜΔΗΣ",
    "ok": true,
    "count": 1,
-   "fetched": 372,
+   "fetched": 383,
    "terms": {
     "notice/ΠΕΑ": {
-     "pages": 2,
+     "pages": 1,
      "first": "2026-12-04",
-     "last": "2026-06-12"
+     "last": "2026-10-06"
     },
     "notice/ενεργειακό πιστοποιητικό": {
      "pages": 0
@@ -38,9 +38,9 @@
      "pages": 0
     },
     "notice/ΥΔΕ": {
-     "pages": 1,
-     "first": "2026-12-01",
-     "last": "2026-09-04"
+     "pages": 2,
+     "first": "2026-12-07",
+     "last": "2026-07-06"
     },
     "notice/υπεύθυνη δήλωση ηλεκτρολόγου": {
      "pages": 0
@@ -65,7 +65,7 @@
     },
     "auction/ΠΕΑ": {
      "pages": 2,
-     "first": "2026-12-04",
+     "first": "2026-12-07",
      "last": "2026-07-10"
     },
     "auction/ενεργειακό πιστοποιητικό": {
@@ -189,50 +189,38 @@
     "revocationStatus",
     "exceptions"
    ],
-   "newest": "2026-12-04",
+   "newest": "2026-12-07",
+   "not_found": 13,
    "rejected_recent": [
-    "Δαπάνες Προμηθειών (Πρόσκληση Υποβολής Προσφοράς 108/26 για την Προμήθεια Μηχανογραφικού Εξοπλισμού ",
-    "Δαπάνες Προμηθειών (Πρόσκληση Υποβολής Προσφοράς για Διενέργεια Εργασιών Χάραξης και Οριοθέτησης Φωτ",
-    "Δαπάνες Προμηθειών (Πρόσκληση Υποβολής Προσφοράς για Διενέργεια Εργασιών Συντήρησης Μετασχηματιστών ",
-    "Δαπάνες Προμηθειών (Πρόσκληση Υποβολής Προσφοράς για Διενέργεια Εργασιών Ασφαλτόστρωσης χώρου Στάθμε",
-    "Δαπάνες Προμηθειών (Πρόσκληση Υποβολής Προσφοράς για Διενέργεια Εργασιών Ανακαίνισης Οικημάτων ΣΕΑΑΥ",
-    "ΑΝΑΘΕΣΗ ΓΙΑ ΝΑΥΑΓΟΣΩΣΤΗ ΣΤΟ ΚΟΛΥΜΒΗΤΗΡΙΟ ΤΟΥ ΠΕΑΚΙ ΙΩΑΝΝΙΝΩΝ "
-   ],
-   "not_found": 13
+    "ΟΙΚΟΝΟΜΙΚΗ ΕΞΥΠΗΡΕΤΗΣΗ ΤΩΝ ΕΠΕΑ & ΤΩΝ ΔΑΣΙΚΩΝ ΥΠΗΡΕΣΙΩΝ ΤΗΣ ΓΓ ΥΠΕΝ ΣΤΟ ΠΡΑΣΙΝΟ ΤΑΜΕΙΟ - ΧΠ ΠΡΟΣΤΑΣΙ"
+   ]
   },
   {
    "name": "Διαύγεια",
    "ok": true,
    "count": 0,
-   "fetched": 62,
-   "sample": "{\"protocolNumber\": \"415097/16546\", \"adam\": null, \"subject\": \"Συγκρότηση Πρωτοβάθμιας τριμελούς Επιτροπής Αναγνώρισης (ΠΕΑ) Ομάδων Παραγωγών (Ομ. Π.), Οργανώσεων Παραγωγών (Ο.Π) και Ενώσεων Οργανώσεων Παραγωγών (Ε.Ο.Π.)\", \"issueDate\": 1796342400000, \"organizationId\": \"5001\", \"signerIds\": [\"100006485\"], \"unitIds\": [\"100106225\"], \"decisionTypeId\": \"2.4.7.1\", \"thematicCategoryIds\": [\"56\"], \"extraFieldValues\": {\"kanonistikipraxitype\": null, \"kanonistikiPraxiPublishMedium\": null, \"fek\": null, \"relatedDecisions\": [], \"documentType\": \"ΠΡΑΞΗ\", \"co_competent\": null}, \"privateData\": false, \"ada\": \"90Φ97ΛΒ-Ι5Χ\", \"publishTimestamp\": 1796371674822, \"submissionTimestamp\": 1796371674822, \"versionId\": \"c8df0",
+   "fetched": 24,
+   "sample": "{\"decisions\": [], \"info\": {\"query\": \"subject:\\\"ΠΕΑ\\\" AND q:\\\"ΠΕΑ\\\" AND submissionTimestamp:[DT(2026-12-05T00:00:00+02:00) TO DT(2026-12-08T16:57:53+02:00)] AND issueDate:[DT(2026-12-05T00:00:00+02:00) TO DT(2026-12-08T00:00:00+02:00)] AND status:\\\"Αναρτημένη\\\"\", \"page\": 0, \"size\": 100, \"actualSize\": 0, \"total\": 0, \"order\": \"recent\"}}",
    "keys": [
-    "protocolNumber",
-    "adam",
-    "subject",
-    "issueDate",
-    "organizationId",
-    "signerIds",
-    "unitIds",
-    "decisionTypeId",
-    "thematicCategoryIds",
-    "extraFieldValues",
-    "privateData",
-    "ada",
-    "publishTimestamp",
-    "submissionTimestamp",
-    "versionId",
-    "status",
-    "url",
-    "documentUrl",
-    "documentChecksum",
-    "attachments",
-    "warnings",
-    "correctedVersionId"
+    "decisions",
+    "info"
    ]
   }
  ],
  "notices": [
+  {
+   "id": "kimdis:notice:26PROC020375881",
+   "source": "ΚΗΜΔΗΣ",
+   "title": "Παροχή υπηρεσίας ελέγχου ηλεκτρολογικών εγκαταστάσεων Δήμου και εκπόνηση Υπευθύνων Δηλώσεων Εγκαταστάτη (ΥΔΕ)",
+   "org": "ΔΗΜΟΣ ΛΟΥΤΡΑΚΙΟΥ - ΠΕΡΑΧΩΡΑΣ - ΑΓΙΩΝ ΘΕΟΔΩΡΩΝ",
+   "date": "2026-12-07",
+   "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml",
+   "ref": "26PROC020375881",
+   "matched": [
+    "ΥΔΕ"
+   ],
+   "first_seen": "2026-12-08T14:55:20+00:00"
+  },
   {
    "id": "kimdis:notice:26PROC020362919",
    "source": "ΚΗΜΔΗΣ",
