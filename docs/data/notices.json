@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T14:55:20+00:00",
+ "generated": "2026-12-08T19:36:04+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -200,7 +200,7 @@
    "ok": true,
    "count": 0,
    "fetched": 24,
-   "sample": "{\"decisions\": [], \"info\": {\"query\": \"subject:\\\"ΠΕΑ\\\" AND q:\\\"ΠΕΑ\\\" AND submissionTimestamp:[DT(2026-12-05T00:00:00+02:00) TO DT(2026-12-08T16:57:53+02:00)] AND issueDate:[DT(2026-12-05T00:00:00+02:00) TO DT(2026-12-08T00:00:00+02:00)] AND status:\\\"Αναρτημένη\\\"\", \"page\": 0, \"size\": 100, \"actualSize\": 0, \"total\": 0, \"order\": \"recent\"}}",
+   "sample": "{\"decisions\": [], \"info\": {\"query\": \"subject:\\\"ΠΕΑ\\\" AND q:\\\"ΠΕΑ\\\" AND submissionTimestamp:[DT(2026-12-05T00:00:00+02:00) TO DT(2026-12-08T21:38:38+02:00)] AND issueDate:[DT(2026-12-05T00:00:00+02:00) TO DT(2026-12-08T00:00:00+02:00)] AND status:\\\"Αναρτημένη\\\"\", \"page\": 0, \"size\": 100, \"actualSize\": 0, \"total\": 0, \"order\": \"recent\"}}",
    "keys": [
     "decisions",
     "info"
