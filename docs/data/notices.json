@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T18:57:51+00:00",
+ "generated": "2026-12-11T00:18:12+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -11,9 +11,10 @@
  "sources": [
   {
    "name": "ΚΗΜΔΗΣ",
-   "ok": true,
-   "count": 4,
-   "fetched": 383,
+   "ok": false,
+   "count": 0,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "fetched": 50,
    "terms": {
     "notice/ΠΕΑ": {
      "pages": 1,
@@ -25,89 +26,6 @@
     },
     "notice/ενεργειακά πιστοποιητικά": {
      "pages": 0
-    },
-    "notice/ενεργειακών πιστοποιητικών": {
-     "pages": 1,
-     "first": "2026-09-11",
-     "last": "2026-09-11"
-    },
-    "notice/πιστοποιητικά ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "notice/πιστοποιητικό ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "notice/ΥΔΕ": {
-     "pages": 2,
-     "first": "2026-12-09",
-     "last": "2026-07-08"
-    },
-    "notice/υπεύθυνη δήλωση ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "notice/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "notice/φωτοβολταϊκά": {
-     "pages": 1,
-     "first": "2026-11-20",
-     "last": "2026-07-13"
-    },
-    "notice/φωτοβολταϊκό": {
-     "pages": 1,
-     "first": "2026-11-23",
-     "last": "2026-06-15"
-    },
-    "notice/φωτοβολταϊκών": {
-     "pages": 1,
-     "first": "2026-12-09",
-     "last": "2026-07-29"
-    },
-    "auction/ΠΕΑ": {
-     "pages": 2,
-     "first": "2026-12-09",
-     "last": "2026-07-13"
-    },
-    "auction/ενεργειακό πιστοποιητικό": {
-     "pages": 0
-    },
-    "auction/ενεργειακά πιστοποιητικά": {
-     "pages": 0
-    },
-    "auction/ενεργειακών πιστοποιητικών": {
-     "pages": 0
-    },
-    "auction/πιστοποιητικά ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "auction/πιστοποιητικό ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "auction/ΥΔΕ": {
-     "pages": 1,
-     "first": "2026-12-03",
-     "last": "2026-09-10"
-    },
-    "auction/υπεύθυνη δήλωση ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "auction/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "auction/φωτοβολταϊκά": {
-     "pages": 1,
-     "first": "2026-09-01",
-     "last": "2026-07-21"
-    },
-    "auction/φωτοβολταϊκό": {
-     "pages": 1,
-     "first": "2026-12-01",
-     "last": "2026-06-30"
-    },
-    "auction/φωτοβολταϊκών": {
-     "pages": 1,
-     "first": "2026-12-03",
-     "last": "2026-06-23"
     }
    },
    "sample": "{\"title\": \"ΠΡΟΣΚΛΗΣΗ Παροχή Υπηρεσίας Ενεργειακής Επιθεώρησης και Έκδοσης ΠΕΑ για τα Σχολικά Κυλικεία του Δήμου Ιεράς Πόλης Μεσολογγίου\", \"referenceNumber\": \"26PROC020362919\", \"signedDate\": \"2026-12-04T00:00:00\", \"publishedDate\": null, \"finalSubmissionDate\": \"2026-12-09T11:00:00\", \"submissionDate\": \"2026-12-04T15:33:48.72\", \"lastUpdateDate\": null, \"cancelled\": false, \"cancellationDate\": null, \"cancellationType\": null, \"cancellationReason\": null, \"cancellationADA\": null, \"amendPreviousNotice\": false, \"amendedNoticeADAM\": null, \"frameworkAgreementNoticeADAM\": null, \"protocolNumber\": \"39053\", \"authorEmail\": null, \"aaht\": \"1007.E83801.0001\", \"biddingWebsite\": null, \"organizationVatNumber\": \"9985",
@@ -189,20 +107,14 @@
     "revocationStatus",
     "exceptions"
    ],
-   "newest": "2026-12-09",
-   "not_found": 14,
-   "rejected_recent": [
-    "Πρόσκληση για την προμήθεια ενός βιντεοεπεξεργαστή εικόνας full HD, 1 πηγής ψυχρού φωτισμού κ ενός π",
-    "ΠΡΟΣΚΛΗΣΗ ΕΚΔ. ΕΝΔΙΑΦ. ΓΙΑ ΤΗΝ ΠΡΟΜΗΘΕΙΑ ΚΑΙ ΕΓΚΑΤΑΣΤΑΣΗ ΠΛΗΡΟΥΣ ΠΙΕΣΤΙΚΟΥ ΣΥΓΚΡΟΤ. ΥΔΕΡΕΥΣΕΩΝΣ",
-    "ΜΟΡΦΟΜΕΤΑΤΡΟΠΕΑΣ ΡΟΗΣ (92192)",
-    "ΟΙΚΟΝΟΜΙΚΗ ΕΞΥΠΗΡΕΤΗΣΗ ΤΩΝ ΕΠΕΑ & ΤΩΝ ΔΑΣΙΚΩΝ ΥΠΗΡΕΣΙΩΝ ΤΗΣ ΓΓ ΥΠΕΝ ΣΤΟ ΠΡΑΣΙΝΟ ΤΑΜΕΙΟ - ΧΠ ΠΡΟΣΤΑΣΙ"
-   ]
+   "newest": "2026-12-04",
+   "not_found": 1
   },
   {
    "name": "Διαύγεια",
    "ok": true,
-   "count": 6,
-   "fetched": 171,
+   "count": 9,
+   "fetched": 192,
    "sample": "{\"protocolNumber\": \"2255\", \"adam\": null, \"subject\": \"ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΩΝ ΕΚΔΟΣΗΣ ΠΙΣΤΟΠΟΙΗΤΙΚΩΝ ΕΝΕΡΓΕΙΑΚΗΣ ΑΠΟΔΟΣΗΣ (ΠΕΑ) ΣΕ ΔΗΜΟΤΙΚΑ ΚΤΙΡΙΑ ΒΑΣΕΙ ΣΥΜΦΩΝΗΤΙΚΟΥ ΜΕ ΑΡ.ΠΡΩΤ.:19263/29-6-26\", \"issueDate\": 1796853600000, \"organizationId\": \"6246\", \"signerIds\": [\"100084267\"], \"unitIds\": [\"81291\"], \"decisionTypeId\": \"Β.2.2\", \"thematicCategoryIds\": [\"16\"], \"extraFieldValues\": {\"org\": null, \"skipVatReason\": null, \"sponsor\": [{\"expenseAmount\": {\"amount\": 36471.21, \"currency\": \"EUR\"}, \"sponsorAFMName\": {\"afm\": \"150711141\", \"afmType\": \"EL\", \"afmCountry\": \"\", \"name\": \"ΤΑΤΑΡΟΠΟΥΛΟΣ ΑΞΙΩΤΗΣ ΝΙΚΟΛΑΟΣ\", \"noVATOrg\": null}}], \"relatedEkgrisiDapanis\": null, \"relatedDecisions\": null, \"documentType\": \"ΠΡΑΞΗ\", \"adam\"",
    "keys": [
     "protocolNumber",
@@ -231,6 +143,19 @@
   }
  ],
  "notices": [
+  {
+   "id": "diavgeia:9ΖΤΗ469Β7Δ-Η79",
+   "source": "Διαύγεια",
+   "title": "Έγκριση δύο (2) Προσκλήσεων Εκδήλωσης Ενδιαφέροντος. Έργο: «Φασματικά τροποποιημένες και ημιδιαφανείς φωτοβολταϊκές διατάξεις περοβσκίτη για την ενσωμάτωσή τους σε σύγχρονες γεωργικές πρακτικές» με κωδικό MIS: 6067327» (Κ.Α. 80985)",
+   "org": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΠΕΛΟΠΟΝΝΗΣΟΥ",
+   "date": "2026-12-10",
+   "url": "https://diavgeia.gov.gr/doc/9ΖΤΗ469Β7Δ-Η79",
+   "ref": "9ΖΤΗ469Β7Δ-Η79",
+   "matched": [
+    "φωτοβολταϊκ*"
+   ],
+   "first_seen": "2026-12-11T00:18:12+00:00"
+  },
   {
    "id": "diavgeia:9ΒΞ1469Β7Γ-0ΞΜ",
    "source": "Διαύγεια",
