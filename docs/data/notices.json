@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T20:08:45+00:00",
+ "generated": "2026-12-12T00:36:04+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -12,13 +12,13 @@
   {
    "name": "ΚΗΜΔΗΣ",
    "ok": true,
-   "count": 5,
-   "fetched": 426,
+   "count": 11,
+   "fetched": 469,
    "terms": {
     "notice/ΠΕΑ": {
-     "pages": 1,
-     "first": "2026-12-04",
-     "last": "2026-10-06"
+     "pages": 2,
+     "first": "2026-12-11",
+     "last": "2026-06-23"
     },
     "notice/ενεργειακό πιστοποιητικό": {
      "pages": 0
@@ -39,7 +39,7 @@
     },
     "notice/ΥΔΕ": {
      "pages": 2,
-     "first": "2026-12-10",
+     "first": "2026-12-11",
      "last": "2026-07-08"
     },
     "notice/υπεύθυνη δήλωση ηλεκτρολόγου": {
@@ -55,12 +55,12 @@
     },
     "notice/φωτοβολταϊκό": {
      "pages": 1,
-     "first": "2026-11-23",
+     "first": "2026-12-11",
      "last": "2026-06-15"
     },
     "notice/φωτοβολταϊκών": {
      "pages": 1,
-     "first": "2026-12-09",
+     "first": "2026-12-11",
      "last": "2026-07-29"
     },
     "auction/ΠΕΑ": {
@@ -110,7 +110,7 @@
      "last": "2026-06-23"
     }
    },
-   "sample": "{\"title\": \"ΠΡΟΣΚΛΗΣΗ Παροχή Υπηρεσίας Ενεργειακής Επιθεώρησης και Έκδοσης ΠΕΑ για τα Σχολικά Κυλικεία του Δήμου Ιεράς Πόλης Μεσολογγίου\", \"referenceNumber\": \"26PROC020362919\", \"signedDate\": \"2026-12-04T00:00:00\", \"publishedDate\": null, \"finalSubmissionDate\": \"2026-12-09T11:00:00\", \"submissionDate\": \"2026-12-04T15:33:48.72\", \"lastUpdateDate\": null, \"cancelled\": false, \"cancellationDate\": null, \"cancellationType\": null, \"cancellationReason\": null, \"cancellationADA\": null, \"amendPreviousNotice\": false, \"amendedNoticeADAM\": null, \"frameworkAgreementNoticeADAM\": null, \"protocolNumber\": \"39053\", \"authorEmail\": null, \"aaht\": \"1007.E83801.0001\", \"biddingWebsite\": null, \"organizationVatNumber\": \"9985",
+   "sample": "{\"title\": \"Πρόσκληση εκδήλωσης ενδιαφέροντος για παροχή υπηρεσιών Μηχανολόγου Μηχανικού για την έκδοση Πιστοποιητικών Ενεργειακής Απόδοσης (ΠΕΑ), τη σύνταξη Μελέτης Πυροπροστασίας και την πλήρη διεκπεραίωση έγκρ\", \"referenceNumber\": \"26PROC020422333\", \"signedDate\": \"2026-12-11T00:00:00\", \"publishedDate\": null, \"finalSubmissionDate\": \"2026-12-16T00:00:00\", \"submissionDate\": \"2026-12-11T12:18:24.589\", \"lastUpdateDate\": \"2026-12-11T00:00:00\", \"cancelled\": false, \"cancellationDate\": null, \"cancellationType\": null, \"cancellationReason\": null, \"cancellationADA\": null, \"amendPreviousNotice\": false, \"amendedNoticeADAM\": null, \"frameworkAgreementNoticeADAM\": null, \"protocolNumber\": \"Δ/3494\", \"authorE",
    "keys": [
     "title",
     "referenceNumber",
@@ -189,11 +189,9 @@
     "revocationStatus",
     "exceptions"
    ],
-   "newest": "2026-12-10",
-   "not_found": 14,
+   "newest": "2026-12-11",
+   "not_found": 15,
    "rejected_recent": [
-    "Πρόσκληση για την προμήθεια ενός βιντεοεπεξεργαστή εικόνας full HD, 1 πηγής ψυχρού φωτισμού κ ενός π",
-    "ΠΡΟΣΚΛΗΣΗ ΕΚΔ. ΕΝΔΙΑΦ. ΓΙΑ ΤΗΝ ΠΡΟΜΗΘΕΙΑ ΚΑΙ ΕΓΚΑΤΑΣΤΑΣΗ ΠΛΗΡΟΥΣ ΠΙΕΣΤΙΚΟΥ ΣΥΓΚΡΟΤ. ΥΔΕΡΕΥΣΕΩΝΣ",
     "Απόφαση για τροποποίηση της αριθ. πρωτ. οικ. ΠΔΕ/ΔΔΟΠΕΑ/300988/4622/12-09-2025 (ΑΔΑΜ 25SYMV017536917",
     "ΜΟΡΦΟΜΕΤΑΤΡΟΠΕΑΣ ΡΟΗΣ (92192)"
    ]
@@ -201,9 +199,9 @@
   {
    "name": "Διαύγεια",
    "ok": true,
-   "count": 9,
-   "fetched": 205,
-   "sample": "{\"protocolNumber\": \"1801\", \"adam\": null, \"subject\": \"Απόφαση Ανάληψης Υποχρέωσης 1801 για: αποστολής των κ.κ. Δημητρίου Ξυνομηλάκη, Αρχιτέκτονα Μηχανικού, Προέδρου ΔΣ ΣΑΔΑΣ – ΠΕΑ και Όλγας Πάππα, Αρχιτέκτονα Μηχανικού, Ειδικής Γραμματέως ΔΣ ΣΑΔΑΣ – ΠΕΑ και Προέδρου Επιστημονικής Επιτροπής Ειδικότητας Αρχιτεκτόνων Μηχανικών ΤΕΕ, για τη συμμετοχή τους ως μέλη του συμβουλίου της UMAR και εκπροσώπων του ΤΕΕ στην 35η Γενική Συνέλευση του οργανισμού, που θα πραγματοποιηθεί από 13 έως 14 Ιανουαρίου 2027 και στη Συνεδρίαση του Συμβουλίου της UMAR από 15 έως 16 Ιανουαρίου 2027, στο Αγκαντίρ (Μαρόκο). Ο κ. Ξυνομηλάκης και η κα Πάππα θα μεταβούν από 12 έως 17 Ιανουαρίου 2027 με δαπάνες του ΤΕΕ (έξοδα μ",
+   "count": 6,
+   "fetched": 146,
+   "sample": "{\"protocolNumber\": \"1589954\", \"adam\": null, \"subject\": \"την αποδέσμευση πλεονάζοντος ποσού λόγω ολοκλήρωσης & πληρωμής της δαπάνης\\nσύμφωνα με το από 3/12/2026 email & το 1583778/3-12-26 Δ/νσης Οικ/κών ΠΕΑΑ\", \"issueDate\": 1796947200000, \"organizationId\": \"5002\", \"signerIds\": [\"100100014\"], \"unitIds\": [\"100026298\"], \"decisionTypeId\": \"Β.1.3\", \"thematicCategoryIds\": [\"20\"], \"extraFieldValues\": {\"financialYear\": 2026, \"budgettype\": \"Τακτικός Προϋπολογισμός\", \"entryNumber\": \"3455 (1948)\", \"partialead\": false, \"recalledExpenseDecision\": true, \"amountWithVAT\": {\"amount\": 14.81, \"currency\": \"EUR\"}, \"amountWithKae\": [], \"relatedPartialADA\": null, \"relatedDecisions\": [], \"documentType\": \"ΠΡΑΞΗ\", \"ada",
    "keys": [
     "protocolNumber",
     "adam",
@@ -231,6 +229,98 @@
   }
  ],
  "notices": [
+  {
+   "id": "kimdis:notice:26PROC020422333",
+   "source": "ΚΗΜΔΗΣ",
+   "title": "Πρόσκληση εκδήλωσης ενδιαφέροντος για παροχή υπηρεσιών Μηχανολόγου Μηχανικού για την έκδοση Πιστοποιητικών Ενεργειακής Απόδοσης (ΠΕΑ), τη σύνταξη Μελέτης Πυροπροστασίας και την πλήρη διεκπεραίωση έγκρ",
+   "org": "ΚΕΝΤΡΟ ΚΟΙΝΩΝΙΚΗΣ ΠΡΟΝΟΙΑΣ ΠΕΡΙΦΕΡΕΙΑΣ ΔΥΤΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ",
+   "date": "2026-12-11",
+   "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml",
+   "ref": "26PROC020422333",
+   "matched": [
+    "ΠΕΑ",
+    "πιστοποιητικ* ενεργειακ*"
+   ],
+   "first_seen": "2026-12-12T00:36:04+00:00"
+  },
+  {
+   "id": "kimdis:notice:26PROC020426151",
+   "source": "ΚΗΜΔΗΣ",
+   "title": "ΝΕΑ ΠΡΟΣΚΛΗΣΗ ΓΙΑ ΥΠΗΡΕΣΙΕΣ ΕΚΠΟΝΗΣΗΣ ΥΔΕ ΕΓΚΑΤΑΣΤΑΣΕΩΝ ΑΜΑΞΟΣΤΑΣΙΟΥ",
+   "org": "ΔΗΜΟΣ ΛΕΒΑΔΕΩΝ",
+   "date": "2026-12-11",
+   "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml",
+   "ref": "26PROC020426151",
+   "matched": [
+    "ΥΔΕ"
+   ],
+   "first_seen": "2026-12-12T00:36:04+00:00"
+  },
+  {
+   "id": "kimdis:notice:26PROC020426755",
+   "source": "ΚΗΜΔΗΣ",
+   "title": "«Παροχή συμβουλευτικών υπηρεσιών για επαύξηση του φωτοβολταϊκού σταθμού της Ιατρικής Σχολής».         ",
+   "org": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΚΡΗΤΗΣ",
+   "date": "2026-12-11",
+   "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml",
+   "ref": "26PROC020426755",
+   "matched": [
+    "φωτοβολταϊκ*"
+   ],
+   "first_seen": "2026-12-12T00:36:04+00:00"
+  },
+  {
+   "id": "kimdis:notice:26PROC020422832",
+   "source": "ΚΗΜΔΗΣ",
+   "title": "Πρόσκληση υποβολής προσφοράς για την προμήθεια και εγκατάσταση φωτιστικών σωμάτων με φωτοβολταϊκό για τον ηλεκτροφωτισμό του χώρου στάθμευσης στην Κυανή Ακτή",
+   "org": "ΔΗΜΟΤΙΚΟ ΛΙΜΕΝΙΚΟ ΤΑΜΕΙΟ ΠΡΕΒΕΖΑΣ",
+   "date": "2026-12-11",
+   "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml",
+   "ref": "26PROC020422832",
+   "matched": [
+    "φωτοβολταϊκ*"
+   ],
+   "first_seen": "2026-12-12T00:36:04+00:00"
+  },
+  {
+   "id": "kimdis:notice:26PROC020425807",
+   "source": "ΚΗΜΔΗΣ",
+   "title": "Υπηρεσίες τεχνικού συμβούλου για τη διαχείριση, επίβλεψη και συντήρηση Η/Μ υποδομών και φωτοβολταϊκών συστημάτων ΜΠΠΜ",
+   "org": "ΔΗΜΟΣ ΠΑΥΛΟΥ ΜΕΛΑ",
+   "date": "2026-12-11",
+   "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml",
+   "ref": "26PROC020425807",
+   "matched": [
+    "φωτοβολταϊκ*"
+   ],
+   "first_seen": "2026-12-12T00:36:04+00:00"
+  },
+  {
+   "id": "kimdis:notice:26PROC020423409",
+   "source": "ΚΗΜΔΗΣ",
+   "title": "Προμήθεια φωτοβολταϊκών φωτιστικών σωμάτων για της ανάγκες του ηλεκτροφωτισμού του Δήμου Πόρου",
+   "org": "ΔΗΜΟΣ ΠΟΡΟΥ",
+   "date": "2026-12-11",
+   "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml",
+   "ref": "26PROC020423409",
+   "matched": [
+    "φωτοβολταϊκ*"
+   ],
+   "first_seen": "2026-12-12T00:36:04+00:00"
+  },
+  {
+   "id": "kimdis:notice:26PROC020423258",
+   "source": "ΚΗΜΔΗΣ",
+   "title": "Προμήθεια φωτοβολταϊκών φωτιστικών σωμάτων για της ανάγκες του ηλεκτροφωτισμού του Δήμου Πόρου",
+   "org": "ΔΗΜΟΣ ΠΟΡΟΥ",
+   "date": "2026-12-11",
+   "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml",
+   "ref": "26PROC020423258",
+   "matched": [
+    "φωτοβολταϊκ*"
+   ],
+   "first_seen": "2026-12-12T00:36:04+00:00"
+  },
   {
    "id": "kimdis:notice:26PROC020407452",
    "source": "ΚΗΜΔΗΣ",
