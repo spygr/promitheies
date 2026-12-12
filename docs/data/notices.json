@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T18:57:33+00:00",
+ "generated": "2026-12-12T23:11:19+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -11,103 +11,15 @@
  "sources": [
   {
    "name": "ΚΗΜΔΗΣ",
-   "ok": true,
-   "count": 11,
-   "fetched": 469,
+   "ok": false,
+   "count": 1,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "fetched": 50,
    "terms": {
     "notice/ΠΕΑ": {
-     "pages": 2,
-     "first": "2026-12-11",
-     "last": "2026-06-23"
-    },
-    "notice/ενεργειακό πιστοποιητικό": {
-     "pages": 0
-    },
-    "notice/ενεργειακά πιστοποιητικά": {
-     "pages": 0
-    },
-    "notice/ενεργειακών πιστοποιητικών": {
-     "pages": 1,
-     "first": "2026-09-11",
-     "last": "2026-09-11"
-    },
-    "notice/πιστοποιητικά ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "notice/πιστοποιητικό ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "notice/ΥΔΕ": {
-     "pages": 2,
-     "first": "2026-12-11",
-     "last": "2026-07-08"
-    },
-    "notice/υπεύθυνη δήλωση ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "notice/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "notice/φωτοβολταϊκά": {
-     "pages": 1,
-     "first": "2026-11-20",
-     "last": "2026-07-13"
-    },
-    "notice/φωτοβολταϊκό": {
      "pages": 1,
      "first": "2026-12-11",
-     "last": "2026-06-15"
-    },
-    "notice/φωτοβολταϊκών": {
-     "pages": 1,
-     "first": "2026-12-11",
-     "last": "2026-07-29"
-    },
-    "auction/ΠΕΑ": {
-     "pages": 2,
-     "first": "2026-12-10",
-     "last": "2026-07-13"
-    },
-    "auction/ενεργειακό πιστοποιητικό": {
-     "pages": 0
-    },
-    "auction/ενεργειακά πιστοποιητικά": {
-     "pages": 0
-    },
-    "auction/ενεργειακών πιστοποιητικών": {
-     "pages": 0
-    },
-    "auction/πιστοποιητικά ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "auction/πιστοποιητικό ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "auction/ΥΔΕ": {
-     "pages": 2,
-     "first": "2026-12-10",
-     "last": "2026-06-16"
-    },
-    "auction/υπεύθυνη δήλωση ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "auction/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "auction/φωτοβολταϊκά": {
-     "pages": 1,
-     "first": "2026-09-01",
-     "last": "2026-07-21"
-    },
-    "auction/φωτοβολταϊκό": {
-     "pages": 1,
-     "first": "2026-12-01",
-     "last": "2026-06-30"
-    },
-    "auction/φωτοβολταϊκών": {
-     "pages": 1,
-     "first": "2026-12-03",
-     "last": "2026-06-23"
+     "last": "2026-10-06"
     }
    },
    "sample": "{\"title\": \"Πρόσκληση εκδήλωσης ενδιαφέροντος για παροχή υπηρεσιών Μηχανολόγου Μηχανικού για την έκδοση Πιστοποιητικών Ενεργειακής Απόδοσης (ΠΕΑ), τη σύνταξη Μελέτης Πυροπροστασίας και την πλήρη διεκπεραίωση έγκρ\", \"referenceNumber\": \"26PROC020422333\", \"signedDate\": \"2026-12-11T00:00:00\", \"publishedDate\": null, \"finalSubmissionDate\": \"2026-12-16T00:00:00\", \"submissionDate\": \"2026-12-11T12:18:24.589\", \"lastUpdateDate\": \"2026-12-11T00:00:00\", \"cancelled\": false, \"cancellationDate\": null, \"cancellationType\": null, \"cancellationReason\": null, \"cancellationADA\": null, \"amendPreviousNotice\": false, \"amendedNoticeADAM\": null, \"frameworkAgreementNoticeADAM\": null, \"protocolNumber\": \"Δ/3494\", \"authorE",
@@ -189,12 +101,7 @@
     "revocationStatus",
     "exceptions"
    ],
-   "newest": "2026-12-11",
-   "not_found": 15,
-   "rejected_recent": [
-    "Απόφαση για τροποποίηση της αριθ. πρωτ. οικ. ΠΔΕ/ΔΔΟΠΕΑ/300988/4622/12-09-2025 (ΑΔΑΜ 25SYMV017536917",
-    "ΜΟΡΦΟΜΕΤΑΤΡΟΠΕΑΣ ΡΟΗΣ (92192)"
-   ]
+   "newest": "2026-12-11"
   },
   {
    "name": "Διαύγεια",
