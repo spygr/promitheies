@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T18:30:20+00:00",
+ "generated": "2026-12-13T22:55:29+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -13,7 +13,7 @@
    "name": "ΚΗΜΔΗΣ",
    "ok": true,
    "count": 9,
-   "fetched": 468,
+   "fetched": 467,
    "terms": {
     "notice/ΠΕΑ": {
      "pages": 2,
@@ -86,7 +86,7 @@
     "auction/ΥΔΕ": {
      "pages": 2,
      "first": "2026-12-10",
-     "last": "2026-06-16"
+     "last": "2026-06-18"
     },
     "auction/υπεύθυνη δήλωση ηλεκτρολόγου": {
      "pages": 0
@@ -197,34 +197,9 @@
   },
   {
    "name": "Διαύγεια",
-   "ok": true,
-   "count": 3,
-   "fetched": 86,
-   "sample": "{\"protocolNumber\": \"1589954\", \"adam\": null, \"subject\": \"την αποδέσμευση πλεονάζοντος ποσού λόγω ολοκλήρωσης & πληρωμής της δαπάνης\\nσύμφωνα με το από 3/12/2026 email & το 1583778/3-12-26 Δ/νσης Οικ/κών ΠΕΑΑ\", \"issueDate\": 1796947200000, \"organizationId\": \"5002\", \"signerIds\": [\"100100014\"], \"unitIds\": [\"100026298\"], \"decisionTypeId\": \"Β.1.3\", \"thematicCategoryIds\": [\"20\"], \"extraFieldValues\": {\"financialYear\": 2026, \"budgettype\": \"Τακτικός Προϋπολογισμός\", \"entryNumber\": \"3455 (1948)\", \"partialead\": false, \"recalledExpenseDecision\": true, \"amountWithVAT\": {\"amount\": 14.81, \"currency\": \"EUR\"}, \"amountWithKae\": [], \"relatedPartialADA\": null, \"relatedDecisions\": [], \"documentType\": \"ΠΡΑΞΗ\", \"ada",
-   "keys": [
-    "protocolNumber",
-    "adam",
-    "subject",
-    "issueDate",
-    "organizationId",
-    "signerIds",
-    "unitIds",
-    "decisionTypeId",
-    "thematicCategoryIds",
-    "extraFieldValues",
-    "privateData",
-    "ada",
-    "publishTimestamp",
-    "submissionTimestamp",
-    "versionId",
-    "status",
-    "url",
-    "documentUrl",
-    "documentChecksum",
-    "attachments",
-    "warnings",
-    "correctedVersionId"
-   ]
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://diavgeia.gov.gr/opendata/search.json?q=%CE%A0%CE%95%CE%91&term=%CE%A0%CE%95%CE%91&subject=%CE%A0%CE%95%CE%91&from_issue_date=2026-12-10&to_issue_date=2026-12-13&size=100&page=0"
   }
  ],
  "notices": [
