@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T22:55:29+00:00",
+ "generated": "2026-12-14T20:02:58+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -12,8 +12,8 @@
   {
    "name": "ΚΗΜΔΗΣ",
    "ok": true,
-   "count": 9,
-   "fetched": 467,
+   "count": 7,
+   "fetched": 375,
    "terms": {
     "notice/ΠΕΑ": {
      "pages": 2,
@@ -64,9 +64,9 @@
      "last": "2026-07-29"
     },
     "auction/ΠΕΑ": {
-     "pages": 2,
+     "pages": 1,
      "first": "2026-12-10",
-     "last": "2026-07-13"
+     "last": "2026-09-25"
     },
     "auction/ενεργειακό πιστοποιητικό": {
      "pages": 0
@@ -84,9 +84,9 @@
      "pages": 0
     },
     "auction/ΥΔΕ": {
-     "pages": 2,
+     "pages": 1,
      "first": "2026-12-10",
-     "last": "2026-06-18"
+     "last": "2026-09-13"
     },
     "auction/υπεύθυνη δήλωση ηλεκτρολόγου": {
      "pages": 0
@@ -190,16 +190,38 @@
     "exceptions"
    ],
    "newest": "2026-12-11",
-   "not_found": 15,
-   "rejected_recent": [
-    "Απόφαση για τροποποίηση της αριθ. πρωτ. οικ. ΠΔΕ/ΔΔΟΠΕΑ/300988/4622/12-09-2025 (ΑΔΑΜ 25SYMV017536917"
-   ]
+   "not_found": 15
   },
   {
    "name": "Διαύγεια",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://diavgeia.gov.gr/opendata/search.json?q=%CE%A0%CE%95%CE%91&term=%CE%A0%CE%95%CE%91&subject=%CE%A0%CE%95%CE%91&from_issue_date=2026-12-10&to_issue_date=2026-12-13&size=100&page=0"
+   "fetched": 43,
+   "sample": "{\"protocolNumber\": \"39998\", \"adam\": null, \"subject\": \"ΑΝΑΘΕΣΗ \\\"Παροχή Υπηρεσίας Ενεργειακής Επιθεώρησης και Έκδοσης ΠΕΑ για τα Σχολικά Κυλικεία του Δήμου Ιεράς Πόλης Μεσολογγίου\\\"\", \"issueDate\": 1797199200000, \"organizationId\": \"6119\", \"signerIds\": [\"100009012\"], \"unitIds\": [\"100103366\"], \"decisionTypeId\": \"Δ.1\", \"thematicCategoryIds\": [\"10004\"], \"extraFieldValues\": {\"person\": [{\"afm\": \"049891558\", \"afmCountry\": \"EL\", \"name\": \"Αντώνιος Γαρδικιώτης\", \"afmType\": \"EL\"}], \"awardAmount\": {\"amount\": 1550.0, \"currency\": \"EUR\"}, \"assignmentType\": \"Υπηρεσίες\", \"cpv\": [\"71314300-5\"], \"textRelatedADA\": null, \"relatedDecisions\": null, \"documentType\": \"ΠΡΑΞΗ\", \"adam\": \"26AWRD020441963\", \"decisionDocumen",
+   "keys": [
+    "protocolNumber",
+    "adam",
+    "subject",
+    "issueDate",
+    "organizationId",
+    "signerIds",
+    "unitIds",
+    "decisionTypeId",
+    "thematicCategoryIds",
+    "extraFieldValues",
+    "privateData",
+    "ada",
+    "publishTimestamp",
+    "submissionTimestamp",
+    "versionId",
+    "status",
+    "url",
+    "documentUrl",
+    "documentChecksum",
+    "attachments",
+    "warnings",
+    "correctedVersionId"
+   ]
   }
  ],
  "notices": [
