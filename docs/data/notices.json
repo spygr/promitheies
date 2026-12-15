@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T03:46:06+00:00",
+ "generated": "2026-12-15T23:51:46+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -12,8 +12,8 @@
   {
    "name": "ΚΗΜΔΗΣ",
    "ok": true,
-   "count": 3,
-   "fetched": 381,
+   "count": 6,
+   "fetched": 430,
    "terms": {
     "notice/ΠΕΑ": {
      "pages": 1,
@@ -38,9 +38,9 @@
      "pages": 0
     },
     "notice/ΥΔΕ": {
-     "pages": 1,
-     "first": "2026-12-11",
-     "last": "2026-09-21"
+     "pages": 2,
+     "first": "2026-12-15",
+     "last": "2026-07-08"
     },
     "notice/υπεύθυνη δήλωση ηλεκτρολόγου": {
      "pages": 0
@@ -65,7 +65,7 @@
     },
     "auction/ΠΕΑ": {
      "pages": 2,
-     "first": "2026-12-14",
+     "first": "2026-12-15",
      "last": "2026-07-14"
     },
     "auction/ενεργειακό πιστοποιητικό": {
@@ -86,7 +86,7 @@
     "auction/ΥΔΕ": {
      "pages": 2,
      "first": "2026-12-14",
-     "last": "2026-06-18"
+     "last": "2026-06-19"
     },
     "auction/υπεύθυνη δήλωση ηλεκτρολόγου": {
      "pages": 0
@@ -101,7 +101,7 @@
     },
     "auction/φωτοβολταϊκό": {
      "pages": 1,
-     "first": "2026-12-01",
+     "first": "2026-12-15",
      "last": "2026-06-30"
     },
     "auction/φωτοβολταϊκών": {
@@ -189,15 +189,15 @@
     "revocationStatus",
     "exceptions"
    ],
-   "newest": "2026-12-14",
-   "not_found": 13
+   "newest": "2026-12-15",
+   "not_found": 14
   },
   {
    "name": "Διαύγεια",
    "ok": true,
    "count": 2,
-   "fetched": 47,
-   "sample": "{\"protocolNumber\": \"39998\", \"adam\": null, \"subject\": \"ΑΝΑΘΕΣΗ \\\"Παροχή Υπηρεσίας Ενεργειακής Επιθεώρησης και Έκδοσης ΠΕΑ για τα Σχολικά Κυλικεία του Δήμου Ιεράς Πόλης Μεσολογγίου\\\"\", \"issueDate\": 1797199200000, \"organizationId\": \"6119\", \"signerIds\": [\"100009012\"], \"unitIds\": [\"100103366\"], \"decisionTypeId\": \"Δ.1\", \"thematicCategoryIds\": [\"10004\"], \"extraFieldValues\": {\"person\": [{\"afm\": \"049891558\", \"afmCountry\": \"EL\", \"name\": \"Αντώνιος Γαρδικιώτης\", \"afmType\": \"EL\"}], \"awardAmount\": {\"amount\": 1550.0, \"currency\": \"EUR\"}, \"assignmentType\": \"Υπηρεσίες\", \"cpv\": [\"71314300-5\"], \"textRelatedADA\": null, \"relatedDecisions\": null, \"documentType\": \"ΠΡΑΞΗ\", \"adam\": \"26AWRD020441963\", \"decisionDocumen",
+   "fetched": 70,
+   "sample": "{\"protocolNumber\": \"ΑΠ1641015\", \"adam\": null, \"subject\": \"Υποβολή δικαιολογητικών απόδοσης 4ης εντολής πληρωμής του έργου: «ΣΥΝΤΗΡΗΣΗ ΑΣΦΑΛΤΟΣΤΡΩΣΕΩΝ ΚΑΙ ΕΠΟΥΛΩΣΗΣ ΛΑΚΟΥΒΩΝ ΣΤΟ ΟΔΙΚΟ ΔΙΚΤΥΟ ΑΡΜΟΔΙΟΤΗΤΑΣ ΠΕΑΑ».\", \"issueDate\": 1797285600000, \"organizationId\": \"5002\", \"signerIds\": [\"100034310\"], \"unitIds\": [\"79009\"], \"decisionTypeId\": \"Β.2.2\", \"thematicCategoryIds\": [\"52\"], \"extraFieldValues\": {\"org\": null, \"skipVatReason\": null, \"sponsor\": [{\"expenseAmount\": {\"amount\": 370437.1, \"currency\": \"EUR\"}, \"sponsorAFMName\": {\"afm\": \"081037004\", \"afmType\": \"EL\", \"afmCountry\": \"\", \"name\": \"ΟΔΟΣ ΑΤΕ\", \"noVATOrg\": null}}], \"relatedEkgrisiDapanis\": null, \"relatedDecisions\": null, \"documentType\": \"ΠΡΑΞΗ\", \"",
    "keys": [
     "protocolNumber",
     "adam",
@@ -225,6 +225,45 @@
   }
  ],
  "notices": [
+  {
+   "id": "kimdis:notice:26PROC020452941",
+   "source": "ΚΗΜΔΗΣ",
+   "title": "Πρόσκληση εκδήλωσης ενδιαφέροντος για την υπηρεσία: «Συντήρηση ηλεκτρολογικής εγκατάστασης του Εκτροφείου Θηραμάτων Καλουσίου Δασαρχείου Πατρών και έκδοση νέας ΥΔΕ ηλεκτρολόγου», συνολικού προϋπολογισ",
+   "org": "ΥΠΟΥΡΓΕΙΟ ΠΕΡΙΒΑΛΛΟΝΤΟΣ ΚΑΙ ΕΝΕΡΓΕΙΑΣ",
+   "date": "2026-12-15",
+   "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml",
+   "ref": "26PROC020452941",
+   "matched": [
+    "ΥΔΕ"
+   ],
+   "first_seen": "2026-12-15T23:51:46+00:00"
+  },
+  {
+   "id": "kimdis:auction:26AWRD020446248",
+   "source": "ΚΗΜΔΗΣ",
+   "title": "Απευθείας ανάθεση στην Νεόπουλος Γ&Α ΟΕ της αντικατάστασης υαλοπίνακα στον ΠΕΑ του ΔΑΚΑ (υλικά και εργασίες)",
+   "org": "ΥΠΟΥΡΓΕΙΟ ΥΠΟΔΟΜΩΝ ΚΑΙ ΜΕΤΑΦΟΡΩΝ",
+   "date": "2026-12-15",
+   "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml",
+   "ref": "26AWRD020446248",
+   "matched": [
+    "ΠΕΑ"
+   ],
+   "first_seen": "2026-12-15T23:51:46+00:00"
+  },
+  {
+   "id": "kimdis:auction:26AWRD020443870",
+   "source": "ΚΗΜΔΗΣ",
+   "title": "ΑΠΟΦΑΣΗ ΑΝΑΘΕΣΗΣ 54/26 Τ.Ε. Προμήθεια, αντικατάσταση και εγκατάσταση εξοπλισμού για την αποκατάσταση και αναβάθμιση του αυτόνομου φωτοβολταϊκού συστήματος ηλεκτροδότησης ",
+   "org": "ΣΥΝΔΕΣΜΟΣ ΠΡΟΣΤΑΣΙΑΣ ΚΑΙ ΑΝΑΠΤΥΞΗΣ ΥΜΗΤΤΟΥ",
+   "date": "2026-12-15",
+   "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml",
+   "ref": "26AWRD020443870",
+   "matched": [
+    "φωτοβολταϊκ*"
+   ],
+   "first_seen": "2026-12-15T23:51:46+00:00"
+  },
   {
    "id": "kimdis:auction:26AWRD020441963",
    "source": "ΚΗΜΔΗΣ",
