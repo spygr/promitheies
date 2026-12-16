@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:54:21+00:00",
+ "generated": "2026-12-16T18:04:44+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -11,10 +11,9 @@
  "sources": [
   {
    "name": "ΚΗΜΔΗΣ",
-   "ok": false,
-   "count": 1,
-   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "fetched": 151,
+   "ok": true,
+   "count": 6,
+   "fetched": 430,
    "terms": {
     "notice/ΠΕΑ": {
      "pages": 1,
@@ -48,6 +47,67 @@
     },
     "notice/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
      "pages": 0
+    },
+    "notice/φωτοβολταϊκά": {
+     "pages": 1,
+     "first": "2026-11-20",
+     "last": "2026-07-13"
+    },
+    "notice/φωτοβολταϊκό": {
+     "pages": 1,
+     "first": "2026-12-11",
+     "last": "2026-06-24"
+    },
+    "notice/φωτοβολταϊκών": {
+     "pages": 1,
+     "first": "2026-12-11",
+     "last": "2026-07-29"
+    },
+    "auction/ΠΕΑ": {
+     "pages": 2,
+     "first": "2026-12-15",
+     "last": "2026-07-14"
+    },
+    "auction/ενεργειακό πιστοποιητικό": {
+     "pages": 0
+    },
+    "auction/ενεργειακά πιστοποιητικά": {
+     "pages": 0
+    },
+    "auction/ενεργειακών πιστοποιητικών": {
+     "pages": 0
+    },
+    "auction/πιστοποιητικά ενεργειακής απόδοσης": {
+     "pages": 0
+    },
+    "auction/πιστοποιητικό ενεργειακής απόδοσης": {
+     "pages": 0
+    },
+    "auction/ΥΔΕ": {
+     "pages": 2,
+     "first": "2026-12-14",
+     "last": "2026-06-19"
+    },
+    "auction/υπεύθυνη δήλωση ηλεκτρολόγου": {
+     "pages": 0
+    },
+    "auction/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
+     "pages": 0
+    },
+    "auction/φωτοβολταϊκά": {
+     "pages": 1,
+     "first": "2026-09-01",
+     "last": "2026-07-21"
+    },
+    "auction/φωτοβολταϊκό": {
+     "pages": 1,
+     "first": "2026-12-15",
+     "last": "2026-06-30"
+    },
+    "auction/φωτοβολταϊκών": {
+     "pages": 1,
+     "first": "2026-12-03",
+     "last": "2026-06-23"
     }
    },
    "sample": "{\"title\": \"Πρόσκληση εκδήλωσης ενδιαφέροντος για παροχή υπηρεσιών Μηχανολόγου Μηχανικού για την έκδοση Πιστοποιητικών Ενεργειακής Απόδοσης (ΠΕΑ), τη σύνταξη Μελέτης Πυροπροστασίας και την πλήρη διεκπεραίωση έγκρ\", \"referenceNumber\": \"26PROC020422333\", \"signedDate\": \"2026-12-11T00:00:00\", \"publishedDate\": null, \"finalSubmissionDate\": \"2026-12-16T00:00:00\", \"submissionDate\": \"2026-12-11T12:18:24.589\", \"lastUpdateDate\": \"2026-12-11T00:00:00\", \"cancelled\": false, \"cancellationDate\": null, \"cancellationType\": null, \"cancellationReason\": null, \"cancellationADA\": null, \"amendPreviousNotice\": false, \"amendedNoticeADAM\": null, \"frameworkAgreementNoticeADAM\": null, \"protocolNumber\": \"Δ/3494\", \"authorE",
@@ -130,7 +190,7 @@
     "exceptions"
    ],
    "newest": "2026-12-15",
-   "not_found": 5
+   "not_found": 14
   },
   {
    "name": "Διαύγεια",
