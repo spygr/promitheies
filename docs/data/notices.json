@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:04:44+00:00",
+ "generated": "2026-12-17T10:35:28+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -11,9 +11,10 @@
  "sources": [
   {
    "name": "ΚΗΜΔΗΣ",
-   "ok": true,
-   "count": 6,
-   "fetched": 430,
+   "ok": false,
+   "count": 0,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "fetched": 50,
    "terms": {
     "notice/ΠΕΑ": {
      "pages": 1,
@@ -27,87 +28,7 @@
      "pages": 0
     },
     "notice/ενεργειακών πιστοποιητικών": {
-     "pages": 1,
-     "first": "2026-09-11",
-     "last": "2026-09-11"
-    },
-    "notice/πιστοποιητικά ενεργειακής απόδοσης": {
      "pages": 0
-    },
-    "notice/πιστοποιητικό ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "notice/ΥΔΕ": {
-     "pages": 2,
-     "first": "2026-12-15",
-     "last": "2026-07-08"
-    },
-    "notice/υπεύθυνη δήλωση ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "notice/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "notice/φωτοβολταϊκά": {
-     "pages": 1,
-     "first": "2026-11-20",
-     "last": "2026-07-13"
-    },
-    "notice/φωτοβολταϊκό": {
-     "pages": 1,
-     "first": "2026-12-11",
-     "last": "2026-06-24"
-    },
-    "notice/φωτοβολταϊκών": {
-     "pages": 1,
-     "first": "2026-12-11",
-     "last": "2026-07-29"
-    },
-    "auction/ΠΕΑ": {
-     "pages": 2,
-     "first": "2026-12-15",
-     "last": "2026-07-14"
-    },
-    "auction/ενεργειακό πιστοποιητικό": {
-     "pages": 0
-    },
-    "auction/ενεργειακά πιστοποιητικά": {
-     "pages": 0
-    },
-    "auction/ενεργειακών πιστοποιητικών": {
-     "pages": 0
-    },
-    "auction/πιστοποιητικά ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "auction/πιστοποιητικό ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "auction/ΥΔΕ": {
-     "pages": 2,
-     "first": "2026-12-14",
-     "last": "2026-06-19"
-    },
-    "auction/υπεύθυνη δήλωση ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "auction/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "auction/φωτοβολταϊκά": {
-     "pages": 1,
-     "first": "2026-09-01",
-     "last": "2026-07-21"
-    },
-    "auction/φωτοβολταϊκό": {
-     "pages": 1,
-     "first": "2026-12-15",
-     "last": "2026-06-30"
-    },
-    "auction/φωτοβολταϊκών": {
-     "pages": 1,
-     "first": "2026-12-03",
-     "last": "2026-06-23"
     }
    },
    "sample": "{\"title\": \"Πρόσκληση εκδήλωσης ενδιαφέροντος για παροχή υπηρεσιών Μηχανολόγου Μηχανικού για την έκδοση Πιστοποιητικών Ενεργειακής Απόδοσης (ΠΕΑ), τη σύνταξη Μελέτης Πυροπροστασίας και την πλήρη διεκπεραίωση έγκρ\", \"referenceNumber\": \"26PROC020422333\", \"signedDate\": \"2026-12-11T00:00:00\", \"publishedDate\": null, \"finalSubmissionDate\": \"2026-12-16T00:00:00\", \"submissionDate\": \"2026-12-11T12:18:24.589\", \"lastUpdateDate\": \"2026-12-11T00:00:00\", \"cancelled\": false, \"cancellationDate\": null, \"cancellationType\": null, \"cancellationReason\": null, \"cancellationADA\": null, \"amendPreviousNotice\": false, \"amendedNoticeADAM\": null, \"frameworkAgreementNoticeADAM\": null, \"protocolNumber\": \"Δ/3494\", \"authorE",
@@ -189,15 +110,15 @@
     "revocationStatus",
     "exceptions"
    ],
-   "newest": "2026-12-15",
-   "not_found": 14
+   "newest": "2026-12-11",
+   "not_found": 2
   },
   {
    "name": "Διαύγεια",
    "ok": true,
-   "count": 12,
-   "fetched": 127,
-   "sample": "{\"protocolNumber\": \"1168\", \"adam\": null, \"subject\": \"ΕΚΔΟΣΞ(Α’ ΠΕΑ) των  1. Παιδικός Σταθμός Σιταγρών 2. Παιδικός Σταθμός Πετρούσας 3. Δημοτικό Σχολείο Άγιος Χρυσόστομος\", \"issueDate\": 1797372000000, \"organizationId\": \"6255\", \"signerIds\": [\"112652\"], \"unitIds\": [\"100062305\"], \"decisionTypeId\": \"Β.2.2\", \"thematicCategoryIds\": [\"20\"], \"extraFieldValues\": {\"org\": null, \"skipVatReason\": null, \"sponsor\": [{\"expenseAmount\": {\"amount\": 2000.0, \"currency\": \"EUR\"}, \"sponsorAFMName\": {\"afm\": \"067918442\", \"afmType\": \"EL\", \"afmCountry\": \"\", \"name\": \"ΑΝΑΣΤΑΣΙΑΔΗΣ ΑΡΙΣΤΟΚΛΗΣ\", \"noVATOrg\": null}}], \"relatedEkgrisiDapanis\": null, \"relatedDecisions\": null, \"documentType\": \"ΠΡΑΞΗ\", \"adam\": \"26PAY020462878\", \"",
+   "count": 13,
+   "fetched": 177,
+   "sample": "{\"protocolNumber\": \"ΑΠ 1640193/Σ305905\", \"adam\": null, \"subject\": \"Μείωση εγγυήσεων του έργου (4ος Ε.Α.Ε.): «ΣΥΝΤΗΡΗΣΗ ΑΣΦΑΛΤΟΣΤΡΩΣΕΩΝ \\nΚΑΙ ΕΠΟΥΛΩΣΗΣ ΛΑΚΟΥΒΩΝ ΣΤΟ ΟΔΙΚΟ ΔΙΚΤΥΟ ΑΡΜΟΔΙΟΤΗΤΑΣ ΠΕΑΑ», α\\nναδόχου «ΟΔΟΣ ΑΤΕ».\", \"issueDate\": 1797379200000, \"organizationId\": \"5002\", \"signerIds\": [\"100070654\"], \"unitIds\": [\"100025079\"], \"decisionTypeId\": \"2.4.7.1\", \"thematicCategoryIds\": [\"52\"], \"extraFieldValues\": {\"kanonistikipraxitype\": \"Πράξη Οργάνου Διοίκησης ΟΤΑ Α’ και Β’ Βαθμού (και εποπτευόμενων φορέων τους)\", \"kanonistikiPraxiPublishMedium\": null, \"fek\": null, \"relatedDecisions\": [], \"documentType\": \"ΠΡΑΞΗ\", \"co_competent\": null}, \"privateData\": false, \"ada\": \"9ΕΖΔ7Λ7-Ο14\", \"publishTimestamp",
    "keys": [
     "protocolNumber",
     "adam",
@@ -225,6 +146,19 @@
   }
  ],
  "notices": [
+  {
+   "id": "diavgeia:Ψ2Θ54690ΒΦ-Ν3Α",
+   "source": "Διαύγεια",
+   "title": "Δ.Σ. 57/16-12-2026 ΘΕΜΑ: ΕΗΔ1 «Έγκριση πρακτικού δικαιολογητικών κατακύρωσης του ανοικτού ηλεκτρονικού διαγωνισμού για την ανάδειξη αναδόχου ΥΠΗΡΕΣΙΩΝ ΔΙΕΝΕΡΓΕΙΑΣ ΕΛΕΓΧΩΝ ΗΛΕΚΤΡ/ΚΩΝ ΕΓΚΕΤΑΣΤΑΣΕΩΝ & ΕΚΔΟΣΗ ΥΔΕ (28/2026), για την κάλυψη των αναγκών του Γενικού Νοσοκομείου Μεσσηνίας (Οργανική Μονάδα Καλαμάτας) προϋπολογισθείσας δαπάνης 80.600,00€ συμπ/νου του ΦΠΑ 24%».",
+   "org": "ΝΟΜ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΚΑΛΑΜΑΤΑΣ",
+   "date": "2026-12-16",
+   "url": "https://diavgeia.gov.gr/doc/Ψ2Θ54690ΒΦ-Ν3Α",
+   "ref": "Ψ2Θ54690ΒΦ-Ν3Α",
+   "matched": [
+    "ΥΔΕ"
+   ],
+   "first_seen": "2026-12-17T10:35:28+00:00"
+  },
   {
    "id": "diavgeia:95Ξ0ΟΡΛΟ-ΒΙ6",
    "source": "Διαύγεια",
