@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:04:27+00:00",
+ "generated": "2026-12-18T13:59:24+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -11,10 +11,9 @@
  "sources": [
   {
    "name": "ΚΗΜΔΗΣ",
-   "ok": false,
-   "count": 2,
-   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "fetched": 299,
+   "ok": true,
+   "count": 7,
+   "fetched": 392,
    "terms": {
     "notice/ΠΕΑ": {
      "pages": 1,
@@ -71,6 +70,44 @@
     },
     "auction/ενεργειακό πιστοποιητικό": {
      "pages": 0
+    },
+    "auction/ενεργειακά πιστοποιητικά": {
+     "pages": 0
+    },
+    "auction/ενεργειακών πιστοποιητικών": {
+     "pages": 0
+    },
+    "auction/πιστοποιητικά ενεργειακής απόδοσης": {
+     "pages": 0
+    },
+    "auction/πιστοποιητικό ενεργειακής απόδοσης": {
+     "pages": 0
+    },
+    "auction/ΥΔΕ": {
+     "pages": 1,
+     "first": "2026-12-14",
+     "last": "2026-09-14"
+    },
+    "auction/υπεύθυνη δήλωση ηλεκτρολόγου": {
+     "pages": 0
+    },
+    "auction/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
+     "pages": 0
+    },
+    "auction/φωτοβολταϊκά": {
+     "pages": 1,
+     "first": "2026-09-01",
+     "last": "2026-07-21"
+    },
+    "auction/φωτοβολταϊκό": {
+     "pages": 1,
+     "first": "2026-12-17",
+     "last": "2026-06-30"
+    },
+    "auction/φωτοβολταϊκών": {
+     "pages": 1,
+     "first": "2026-12-17",
+     "last": "2026-06-23"
     }
    },
    "sample": "{\"title\": \"Πρόσκληση εκδήλωσης ενδιαφέροντος για παροχή υπηρεσιών Μηχανολόγου Μηχανικού για την έκδοση Πιστοποιητικών Ενεργειακής Απόδοσης (ΠΕΑ), τη σύνταξη Μελέτης Πυροπροστασίας και την πλήρη διεκπεραίωση έγκρ\", \"referenceNumber\": \"26PROC020422333\", \"signedDate\": \"2026-12-11T00:00:00\", \"publishedDate\": null, \"finalSubmissionDate\": \"2026-12-16T00:00:00\", \"submissionDate\": \"2026-12-11T12:18:24.589\", \"lastUpdateDate\": \"2026-12-11T00:00:00\", \"cancelled\": false, \"cancellationDate\": null, \"cancellationType\": null, \"cancellationReason\": null, \"cancellationADA\": null, \"amendPreviousNotice\": false, \"amendedNoticeADAM\": null, \"frameworkAgreementNoticeADAM\": null, \"protocolNumber\": \"Δ/3494\", \"authorE",
@@ -152,8 +189,8 @@
     "revocationStatus",
     "exceptions"
    ],
-   "newest": "2026-12-16",
-   "not_found": 6,
+   "newest": "2026-12-17",
+   "not_found": 15,
    "rejected_recent": [
     "Πρόσκληση υποβολής προσφοράς για την παροχή υπηρεσιών συντήρησης των δύο ανελκυστήρων  του κτηρίου ε",
     "E.A. ΠΡΟΜΗΘΕΙΑ ΜΟΡΦΟΜΕΤΑΤΡΟΠΕΑ ΠΙΕΣΕΩΝ"
@@ -163,7 +200,7 @@
    "name": "Διαύγεια",
    "ok": true,
    "count": 11,
-   "fetched": 164,
+   "fetched": 178,
    "sample": "{\"protocolNumber\": \"ΑΠ 1640193/Σ305905\", \"adam\": null, \"subject\": \"Μείωση εγγυήσεων του έργου (4ος Ε.Α.Ε.): «ΣΥΝΤΗΡΗΣΗ ΑΣΦΑΛΤΟΣΤΡΩΣΕΩΝ \\nΚΑΙ ΕΠΟΥΛΩΣΗΣ ΛΑΚΟΥΒΩΝ ΣΤΟ ΟΔΙΚΟ ΔΙΚΤΥΟ ΑΡΜΟΔΙΟΤΗΤΑΣ ΠΕΑΑ», α\\nναδόχου «ΟΔΟΣ ΑΤΕ».\", \"issueDate\": 1797379200000, \"organizationId\": \"5002\", \"signerIds\": [\"100070654\"], \"unitIds\": [\"100025079\"], \"decisionTypeId\": \"2.4.7.1\", \"thematicCategoryIds\": [\"52\"], \"extraFieldValues\": {\"kanonistikipraxitype\": \"Πράξη Οργάνου Διοίκησης ΟΤΑ Α’ και Β’ Βαθμού (και εποπτευόμενων φορέων τους)\", \"kanonistikiPraxiPublishMedium\": null, \"fek\": null, \"relatedDecisions\": [], \"documentType\": \"ΠΡΑΞΗ\", \"co_competent\": null}, \"privateData\": false, \"ada\": \"9ΕΖΔ7Λ7-Ο14\", \"publishTimestamp",
    "keys": [
     "protocolNumber",
@@ -192,6 +229,32 @@
   }
  ],
  "notices": [
+  {
+   "id": "kimdis:auction:26AWRD020473370",
+   "source": "ΚΗΜΔΗΣ",
+   "title": "Παροχή συμβουλευτικών υπηρεσιών για επαύξηση του φωτοβολταϊκού σταθμού της Ιατρικής Σχολής ",
+   "org": "ΠΑΝΕΠΙΣΤΗΜΙΟ ΚΡΗΤΗΣ",
+   "date": "2026-12-17",
+   "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml",
+   "ref": "26AWRD020473370",
+   "matched": [
+    "φωτοβολταϊκ*"
+   ],
+   "first_seen": "2026-12-18T13:59:24+00:00"
+  },
+  {
+   "id": "kimdis:auction:26AWRD020476224",
+   "source": "ΚΗΜΔΗΣ",
+   "title": "Υπηρεσίες τεχνικού συμβούλου για τη διαχείριση, επίβλεψη και συντήρηση Η/Μ υποδομών και φωτοβολταϊκών συστημάτων ΜΠΠΜ",
+   "org": "ΔΗΜΟΣ ΠΑΥΛΟΥ ΜΕΛΑ",
+   "date": "2026-12-17",
+   "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml",
+   "ref": "26AWRD020476224",
+   "matched": [
+    "φωτοβολταϊκ*"
+   ],
+   "first_seen": "2026-12-18T13:59:24+00:00"
+  },
   {
    "id": "kimdis:auction:26AWRD020459582",
    "source": "ΚΗΜΔΗΣ",
