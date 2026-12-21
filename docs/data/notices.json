@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T13:29:49+00:00",
+ "generated": "2026-12-21T11:13:49+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -12,9 +12,9 @@
   {
    "name": "ΚΗΜΔΗΣ",
    "ok": false,
-   "count": 2,
+   "count": 0,
    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "fetched": 151,
+   "fetched": 51,
    "terms": {
     "notice/ΠΕΑ": {
      "pages": 1,
@@ -39,17 +39,6 @@
      "pages": 0
     },
     "notice/ΥΔΕ": {
-     "pages": 2,
-     "first": "2026-12-18",
-     "last": "2026-07-13"
-    },
-    "notice/υπεύθυνη δήλωση ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "notice/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "notice/φωτοβολταϊκά": {
      "pages": 0
     }
    },
@@ -132,17 +121,14 @@
     "revocationStatus",
     "exceptions"
    ],
-   "newest": "2026-12-18",
-   "not_found": 6,
-   "rejected_recent": [
-    "ΠΡΟΣΚΛΗΣΗ ΠΡΟΜΗΘΕΙΑΣ ΓΙΑ 'ΠΕΤΑΛΟΥΔΕΣ Νο 21,23,25' ΤΟΥ Γ.Ν.ΛΑΡΙΣΑΣ"
-   ]
+   "newest": "2026-12-11",
+   "not_found": 4
   },
   {
    "name": "Διαύγεια",
    "ok": true,
    "count": 2,
-   "fetched": 86,
+   "fetched": 45,
    "sample": "{\"protocolNumber\": \"2158\", \"adam\": null, \"subject\": \"Έγκριση του 2ου ΑΠΕ για το έργο: «ΣΥΝΤΗΡΗΣΗ ΣΤΗΘΑΙΩΝ ΑΣΦΑΛΕΙΑΣ ΚΑΙ ΑΠΟΚΑΤΑΣΤΑΣΗ ΣΗΜΑΝΣΗΣ ΣΤΟ ΟΔΙΚΟ ΔΙΚΤΥΟ ΑΡΜΟΔΙΟΤΗΤΑΣ ΠΕΑΑ», αναδόχου εταιρείας MAYCON HELLAS CONSTRUCTION COMPANY S.A, ΣΕ ΙΣΟΖΥΓΙΟ ως προς το αρχικό συμβατικό αντικείμενο, ύψους 1.301.389,25 ευρώ με Γ.Ε. & Ο.Ε., με απολογιστικά, με αναθεώρηση και τον Φ.Π.Α.\", \"issueDate\": 1797552000000, \"organizationId\": \"5002\", \"signerIds\": [\"100084262\"], \"unitIds\": [\"100088848\"], \"decisionTypeId\": \"2.4.7.1\", \"thematicCategoryIds\": [\"24\"], \"extraFieldValues\": {\"kanonistikipraxitype\": \"Πράξη Οργάνου Διοίκησης ΟΤΑ Α’ και Β’ Βαθμού (και εποπτευόμενων φορέων τους)\", \"kanonistikiPraxiPublishMedi",
    "keys": [
     "protocolNumber",
