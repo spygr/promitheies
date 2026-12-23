@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:56:55+00:00",
+ "generated": "2026-12-23T14:57:35+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -203,8 +203,8 @@
    "name": "Διαύγεια",
    "ok": true,
    "count": 7,
-   "fetched": 107,
-   "sample": "{\"protocolNumber\": \"Α/1360\", \"adam\": null, \"subject\": \"Πληρωμές παραβόλων (ΠΕΑ, e-άδειες ,e-παράβολα ...\", \"issueDate\": 1797897600000, \"organizationId\": \"6003\", \"signerIds\": [\"100081642\"], \"unitIds\": [\"100099627\"], \"decisionTypeId\": \"Β.2.2\", \"thematicCategoryIds\": [\"20\"], \"extraFieldValues\": {\"org\": {\"afm\": \"099711740\", \"afmCountry\": \"EL\", \"afmType\": \"EL\", \"enterName\": false, \"name\": \"Δήμος Αγιάς\", \"noVATOrg\": null}, \"skipVatReason\": null, \"sponsor\": [{\"cpv\": null, \"expenseAmount\": {\"amount\": 10.0, \"currency\": \"EUR\"}, \"kae\": \"000.2420989001\", \"sponsorAFMName\": {\"afm\": \"090002260\", \"afmCountry\": \"EL\", \"afmType\": \"EL\", \"enterName\": false, \"name\": \"ΤΕΧΝΙΚΟ ΕΠΙΜΕΛΗΤΗΡΙΟ ΕΛΛΑΔΟΣ\", \"noVATOrg\": nul",
+   "fetched": 114,
+   "sample": "{\"protocolNumber\": \"21561\", \"adam\": null, \"subject\": \"AΠΟΦΑΣΗ ΔΙΟΙΚΗΤΡΙΑΣ ΓΙΑ ΤΗΝ ΑΝΑΘΕΣΗ ΠΑΡΟΧΗΣ ΥΠΗΡ. ΣΥΜΒΟΥΛΟΥ ΔΙΕΞΑΓΩΓΗΣ ΕΝΕΡΓ. ΕΛΕΓΧΟΥ, ΕΚΔ. ΠΙΣΤΟΠ. ΕΝΕΡΓ. ΑΠΟΔΟΣΗΣ (ΠΕΑ) ΚΑΙ ΔΙΑΜ. ΠΡΟΤΑΣΕΩΝ ΕΝΕΡΓ. ΑΝΑΒ ΣΤΟ Γ.Ν.-Κ.Υ. ΦΙΛΙΑΤΩΝ                     Ο)\", \"issueDate\": 1797976800000, \"organizationId\": \"99221887\", \"signerIds\": [\"100099431\"], \"unitIds\": [\"76100\"], \"decisionTypeId\": \"Δ.2.2\", \"thematicCategoryIds\": [\"10007\"], \"extraFieldValues\": {\"person\": null, \"awardAmount\": {\"amount\": 36332.0, \"currency\": \"EUR\"}, \"textRelatedADA\": null, \"relatedDecisions\": null, \"documentType\": \"ΠΡΑΞΗ\", \"adam\": \"26AWRD020526101\", \"decisionDocumentHash\": \"464730eb39869e040dacc1aad171feac42d67f6ab7e6eb313ce028db",
    "keys": [
     "protocolNumber",
     "adam",
