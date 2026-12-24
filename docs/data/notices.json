@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T14:57:35+00:00",
+ "generated": "2026-12-24T10:56:53+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -11,9 +11,10 @@
  "sources": [
   {
    "name": "ΚΗΜΔΗΣ",
-   "ok": true,
-   "count": 6,
-   "fetched": 383,
+   "ok": false,
+   "count": 3,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "fetched": 101,
    "terms": {
     "notice/ΠΕΑ": {
      "pages": 1,
@@ -38,76 +39,9 @@
      "pages": 0
     },
     "notice/ΥΔΕ": {
-     "pages": 2,
-     "first": "2026-12-22",
-     "last": "2026-07-15"
-    },
-    "notice/υπεύθυνη δήλωση ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "notice/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "notice/φωτοβολταϊκά": {
      "pages": 1,
-     "first": "2026-11-20",
-     "last": "2026-07-13"
-    },
-    "notice/φωτοβολταϊκό": {
-     "pages": 1,
-     "first": "2026-12-11",
-     "last": "2026-07-03"
-    },
-    "notice/φωτοβολταϊκών": {
-     "pages": 1,
-     "first": "2026-12-22",
-     "last": "2026-07-29"
-    },
-    "auction/ΠΕΑ": {
-     "pages": 1,
-     "first": "2026-12-18",
-     "last": "2026-10-13"
-    },
-    "auction/ενεργειακό πιστοποιητικό": {
-     "pages": 0
-    },
-    "auction/ενεργειακά πιστοποιητικά": {
-     "pages": 0
-    },
-    "auction/ενεργειακών πιστοποιητικών": {
-     "pages": 0
-    },
-    "auction/πιστοποιητικά ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "auction/πιστοποιητικό ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "auction/ΥΔΕ": {
-     "pages": 2,
-     "first": "2026-12-22",
-     "last": "2026-06-29"
-    },
-    "auction/υπεύθυνη δήλωση ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "auction/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "auction/φωτοβολταϊκά": {
-     "pages": 1,
-     "first": "2026-09-01",
-     "last": "2026-07-21"
-    },
-    "auction/φωτοβολταϊκό": {
-     "pages": 1,
-     "first": "2026-12-18",
-     "last": "2026-06-30"
-    },
-    "auction/φωτοβολταϊκών": {
-     "pages": 1,
-     "first": "2026-12-21",
-     "last": "2026-07-29"
+     "first": "2026-12-23",
+     "last": "2026-10-23"
     }
    },
    "sample": "{\"title\": \"Πρόσκληση εκδήλωσης ενδιαφέροντος για παροχή υπηρεσιών Μηχανολόγου Μηχανικού για την έκδοση Πιστοποιητικών Ενεργειακής Απόδοσης (ΠΕΑ), τη σύνταξη Μελέτης Πυροπροστασίας και την πλήρη διεκπεραίωση έγκρ\", \"referenceNumber\": \"26PROC020422333\", \"signedDate\": \"2026-12-11T00:00:00\", \"publishedDate\": null, \"finalSubmissionDate\": \"2026-12-16T00:00:00\", \"submissionDate\": \"2026-12-11T12:18:24.589\", \"lastUpdateDate\": \"2026-12-11T00:00:00\", \"cancelled\": false, \"cancellationDate\": null, \"cancellationType\": null, \"cancellationReason\": null, \"cancellationADA\": null, \"amendPreviousNotice\": false, \"amendedNoticeADAM\": null, \"frameworkAgreementNoticeADAM\": null, \"protocolNumber\": \"Δ/3494\", \"authorE",
@@ -189,9 +123,11 @@
     "revocationStatus",
     "exceptions"
    ],
-   "newest": "2026-12-22",
-   "not_found": 15,
+   "newest": "2026-12-23",
+   "not_found": 4,
    "rejected_recent": [
+    "Υπηρεσία Αναβάθμισης Συστήματος Εξουδετέρωσης Υγρών Αποβλήτων του Μικροβιολογικού Εργαστηρίου",
+    "ΔΙΑΚΗΡΥΞΗ 11/2026 ΜΕΙΟΔΟΤΙΚΟΣ ΔΙΑΓΩΝΙΣΜΟΣ ν.2881/01 ΓΙΑ ΤΗΝ ΑΠΟΜΑΚΡΥΝΣΗ-ΕΞΟΥΔΕΤΕΡΩΣΗ ΑΠΟ ΤΟΝ ΛΙΜΕΝΑ ",
     "ΠΡΟΣΚΛΗΣΗ 339/2026 ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΩΝ  ΥΓΕΙΟΝΟΜΙΚΟY ΥΛΙΚΟY - ΣΥΡΙΓΓΕΣ  ΒΕΛΟΝΣ ΕΝΕΣΕΩΝ- ΠΕΤΑΛΟΥΔΕΣ - ",
     "Παροχή Υπηρεσιών Τεχνικού Συμβούλου για την Σύνταξη Μετάβασης στην Ενεργειακή Ουδετερότητα στον Κύκλ",
     "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΠΡΟΣΦΟΡΑΣ ΜΕ ΤΙΤΛΟ:ΥΠΗΡΕΣΙΕΣ ΥΠΟΘΑΛΑΣΣΙΑΣ ΕΠΙΘΕΩΡΗΣΗΣ ΚΑΙ ΥΔΡΟΓΡΑΦΙΚΗΣ ΑΠΟΤΥΠΩΣΗΣ",
@@ -203,7 +139,7 @@
    "name": "Διαύγεια",
    "ok": true,
    "count": 7,
-   "fetched": 114,
+   "fetched": 227,
    "sample": "{\"protocolNumber\": \"21561\", \"adam\": null, \"subject\": \"AΠΟΦΑΣΗ ΔΙΟΙΚΗΤΡΙΑΣ ΓΙΑ ΤΗΝ ΑΝΑΘΕΣΗ ΠΑΡΟΧΗΣ ΥΠΗΡ. ΣΥΜΒΟΥΛΟΥ ΔΙΕΞΑΓΩΓΗΣ ΕΝΕΡΓ. ΕΛΕΓΧΟΥ, ΕΚΔ. ΠΙΣΤΟΠ. ΕΝΕΡΓ. ΑΠΟΔΟΣΗΣ (ΠΕΑ) ΚΑΙ ΔΙΑΜ. ΠΡΟΤΑΣΕΩΝ ΕΝΕΡΓ. ΑΝΑΒ ΣΤΟ Γ.Ν.-Κ.Υ. ΦΙΛΙΑΤΩΝ                     Ο)\", \"issueDate\": 1797976800000, \"organizationId\": \"99221887\", \"signerIds\": [\"100099431\"], \"unitIds\": [\"76100\"], \"decisionTypeId\": \"Δ.2.2\", \"thematicCategoryIds\": [\"10007\"], \"extraFieldValues\": {\"person\": null, \"awardAmount\": {\"amount\": 36332.0, \"currency\": \"EUR\"}, \"textRelatedADA\": null, \"relatedDecisions\": null, \"documentType\": \"ΠΡΑΞΗ\", \"adam\": \"26AWRD020526101\", \"decisionDocumentHash\": \"464730eb39869e040dacc1aad171feac42d67f6ab7e6eb313ce028db",
    "keys": [
     "protocolNumber",
@@ -232,6 +168,19 @@
   }
  ],
  "notices": [
+  {
+   "id": "kimdis:notice:26PROC020525626",
+   "source": "ΚΗΜΔΗΣ",
+   "title": "ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΩΝ ΓΙΑ ΕΛΕΓΧΟ ΗΛΕΚΤΡΟΛΟΓΙΚΩΝ ΕΓΚΑΤΑΣΤΑΣΕΩΝ-ΕΚΔΟΣΗ ΥΔΕ-ΠΡΟΜΗΘΕΙΑ & ΣΥΝΔΕΣΗ ΜΕΤΑΣΧΗΜΑΤΙΣΤΩΝ ΣΤΟ ΜΣΤ",
+   "org": "ΜΗΤΡΟΠΟΛΙΤΙΚΟΣ ΟΡΓΑΝΙΣΜΟΣ ΜΟΥΣΕΙΩΝ ΕΙΚΑΣΤΙΚΩΝ ΤΕΧΝΩΝ ΘΕΣΣΑΛΟΝΙΚΗΣ",
+   "date": "2026-12-23",
+   "url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml",
+   "ref": "26PROC020525626",
+   "matched": [
+    "ΥΔΕ"
+   ],
+   "first_seen": "2026-12-24T10:56:53+00:00"
+  },
   {
    "id": "kimdis:notice:26PROC020516325",
    "source": "ΚΗΜΔΗΣ",
