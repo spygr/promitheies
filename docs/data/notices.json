@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T10:44:05+00:00",
+ "generated": "2026-12-27T14:39:18+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -11,9 +11,10 @@
  "sources": [
   {
    "name": "ΚΗΜΔΗΣ",
-   "ok": true,
-   "count": 3,
-   "fetched": 387,
+   "ok": false,
+   "count": 0,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "fetched": 200,
    "terms": {
     "notice/ΠΕΑ": {
      "pages": 1,
@@ -64,50 +65,9 @@
      "last": "2026-07-29"
     },
     "auction/ΠΕΑ": {
-     "pages": 2,
+     "pages": 1,
      "first": "2026-12-24",
-     "last": "2026-07-27"
-    },
-    "auction/ενεργειακό πιστοποιητικό": {
-     "pages": 0
-    },
-    "auction/ενεργειακά πιστοποιητικά": {
-     "pages": 0
-    },
-    "auction/ενεργειακών πιστοποιητικών": {
-     "pages": 0
-    },
-    "auction/πιστοποιητικά ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "auction/πιστοποιητικό ενεργειακής απόδοσης": {
-     "pages": 0
-    },
-    "auction/ΥΔΕ": {
-     "pages": 2,
-     "first": "2026-12-24",
-     "last": "2026-06-30"
-    },
-    "auction/υπεύθυνη δήλωση ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "auction/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "auction/φωτοβολταϊκά": {
-     "pages": 1,
-     "first": "2026-09-01",
-     "last": "2026-07-21"
-    },
-    "auction/φωτοβολταϊκό": {
-     "pages": 1,
-     "first": "2026-12-18",
-     "last": "2026-06-30"
-    },
-    "auction/φωτοβολταϊκών": {
-     "pages": 1,
-     "first": "2026-12-23",
-     "last": "2026-07-29"
+     "last": "2026-10-13"
     }
    },
    "sample": "{\"title\": \"Πρόσκληση εκδήλωσης ενδιαφέροντος για παροχή υπηρεσιών Μηχανολόγου Μηχανικού για την έκδοση Πιστοποιητικών Ενεργειακής Απόδοσης (ΠΕΑ), τη σύνταξη Μελέτης Πυροπροστασίας και την πλήρη διεκπεραίωση έγκρ\", \"referenceNumber\": \"26PROC020422333\", \"signedDate\": \"2026-12-11T00:00:00\", \"publishedDate\": null, \"finalSubmissionDate\": \"2026-12-16T00:00:00\", \"submissionDate\": \"2026-12-11T12:18:24.589\", \"lastUpdateDate\": \"2026-12-11T00:00:00\", \"cancelled\": false, \"cancellationDate\": null, \"cancellationType\": null, \"cancellationReason\": null, \"cancellationADA\": null, \"amendPreviousNotice\": false, \"amendedNoticeADAM\": null, \"frameworkAgreementNoticeADAM\": null, \"protocolNumber\": \"Δ/3494\", \"authorE",
@@ -190,7 +150,7 @@
     "exceptions"
    ],
    "newest": "2026-12-24",
-   "not_found": 13,
+   "not_found": 6,
    "rejected_recent": [
     "ΕΝΔΟΑΓΓΕΙΑΚΟΣ ΜΟΡΦΟΤΡΟΠΕΑΣ ΡΟΗΣ ΑΙΜΑΤΟΣ ΚΑΙ ΣΥΜΒΑΤΟΣ ΜΙΚΡΟΚΑΘΕΤΗΡΑΣ ΓΙΑ ΤΗ ΜΟΝΑΔΑ ΕΠΕΜΒΑΤΙΚΗΣ ΑΚΤΙΝΟ"
    ]
