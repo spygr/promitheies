@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T14:39:18+00:00",
+ "generated": "2026-12-28T12:30:33+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -11,10 +11,9 @@
  "sources": [
   {
    "name": "ΚΗΜΔΗΣ",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "fetched": 200,
+   "fetched": 294,
    "terms": {
     "notice/ΠΕΑ": {
      "pages": 1,
@@ -68,6 +67,47 @@
      "pages": 1,
      "first": "2026-12-24",
      "last": "2026-10-13"
+    },
+    "auction/ενεργειακό πιστοποιητικό": {
+     "pages": 0
+    },
+    "auction/ενεργειακά πιστοποιητικά": {
+     "pages": 0
+    },
+    "auction/ενεργειακών πιστοποιητικών": {
+     "pages": 0
+    },
+    "auction/πιστοποιητικά ενεργειακής απόδοσης": {
+     "pages": 0
+    },
+    "auction/πιστοποιητικό ενεργειακής απόδοσης": {
+     "pages": 0
+    },
+    "auction/ΥΔΕ": {
+     "pages": 1,
+     "first": "2026-12-24",
+     "last": "2026-09-17"
+    },
+    "auction/υπεύθυνη δήλωση ηλεκτρολόγου": {
+     "pages": 0
+    },
+    "auction/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
+     "pages": 0
+    },
+    "auction/φωτοβολταϊκά": {
+     "pages": 1,
+     "first": "2026-09-01",
+     "last": "2026-07-21"
+    },
+    "auction/φωτοβολταϊκό": {
+     "pages": 1,
+     "first": "2026-12-18",
+     "last": "2026-07-13"
+    },
+    "auction/φωτοβολταϊκών": {
+     "pages": 1,
+     "first": "2026-12-23",
+     "last": "2026-07-29"
     }
    },
    "sample": "{\"title\": \"Πρόσκληση εκδήλωσης ενδιαφέροντος για παροχή υπηρεσιών Μηχανολόγου Μηχανικού για την έκδοση Πιστοποιητικών Ενεργειακής Απόδοσης (ΠΕΑ), τη σύνταξη Μελέτης Πυροπροστασίας και την πλήρη διεκπεραίωση έγκρ\", \"referenceNumber\": \"26PROC020422333\", \"signedDate\": \"2026-12-11T00:00:00\", \"publishedDate\": null, \"finalSubmissionDate\": \"2026-12-16T00:00:00\", \"submissionDate\": \"2026-12-11T12:18:24.589\", \"lastUpdateDate\": \"2026-12-11T00:00:00\", \"cancelled\": false, \"cancellationDate\": null, \"cancellationType\": null, \"cancellationReason\": null, \"cancellationADA\": null, \"amendPreviousNotice\": false, \"amendedNoticeADAM\": null, \"frameworkAgreementNoticeADAM\": null, \"protocolNumber\": \"Δ/3494\", \"authorE",
@@ -150,44 +190,34 @@
     "exceptions"
    ],
    "newest": "2026-12-24",
-   "not_found": 6,
-   "rejected_recent": [
-    "ΕΝΔΟΑΓΓΕΙΑΚΟΣ ΜΟΡΦΟΤΡΟΠΕΑΣ ΡΟΗΣ ΑΙΜΑΤΟΣ ΚΑΙ ΣΥΜΒΑΤΟΣ ΜΙΚΡΟΚΑΘΕΤΗΡΑΣ ΓΙΑ ΤΗ ΜΟΝΑΔΑ ΕΠΕΜΒΑΤΙΚΗΣ ΑΚΤΙΝΟ"
-   ]
+   "not_found": 13
   },
   {
    "name": "Διαύγεια",
    "ok": true,
-   "count": 2,
-   "fetched": 46,
-   "sample": "{\"protocolNumber\": \"667631\", \"adam\": null, \"subject\": \"α ν ά κ λ η σ η της ανάληψης υποχρεώσης πίστωσης με Α.Π.1456023/06-11-2026 και ΑΔΑ ΨΠΣ77Λ7-3ΞΓ,\\nύψους τρία ευρώ και εβδομήντα δύο λεπτά (3,72 €) του προϋπολογισμού εξόδων του Ειδικού Φορέα 05.0072 Υπ.\\nΔιοίκησης-Οικονομικού ΠΕ ΑΑ -Τακτικός ΠΥ KΑΕ 2410189003 \\\"Αγορές υλικών για χημικούς και φυτοπαθολογικούς\\nελέγχους\\\" του οικονομικού έτους 2026 για \\\"αποδέσμευση ποσού κατόπιν ολοκλήρωσης της τιμολόγησης και έκδοσης των\\nσχετικών Χ.Ε σύμφωνα με το από 15-12-2026 email Τμήματος Προμηθειών. ΣΧΕΤ. 1652434/17-12-26 αίτ. Δ/νσης Οικ.\\nΠΕΑΑ\", \"issueDate\": 1798070400000, \"organizationId\": \"5002\", \"signerIds\": [\"100100014\"], \"unitIds\": [\"10002629",
+   "count": 3,
+   "fetched": 18,
+   "sample": "{\"decisions\": [], \"info\": {\"query\": \"subject:\\\"ΠΕΑ\\\" AND q:\\\"ΠΕΑ\\\" AND submissionTimestamp:[DT(2026-12-25T00:00:00+02:00) TO DT(2026-12-28T14:35:59+02:00)] AND issueDate:[DT(2026-12-25T00:00:00+02:00) TO DT(2026-12-28T00:00:00+02:00)] AND status:\\\"Αναρτημένη\\\"\", \"page\": 0, \"size\": 100, \"actualSize\": 0, \"total\": 0, \"order\": \"recent\"}}",
    "keys": [
-    "protocolNumber",
-    "adam",
-    "subject",
-    "issueDate",
-    "organizationId",
-    "signerIds",
-    "unitIds",
-    "decisionTypeId",
-    "thematicCategoryIds",
-    "extraFieldValues",
-    "privateData",
-    "ada",
-    "publishTimestamp",
-    "submissionTimestamp",
-    "versionId",
-    "status",
-    "url",
-    "documentUrl",
-    "documentChecksum",
-    "attachments",
-    "warnings",
-    "correctedVersionId"
+    "decisions",
+    "info"
    ]
   }
  ],
  "notices": [
+  {
+   "id": "diavgeia:ΡΡΕΔ469Η2Π-ΤΛΘ",
+   "source": "Διαύγεια",
+   "title": "ΔΙΑΚΗΡΥΞΗ για παροχή υπηρεσιών έκδοσης Υπεύθυνης Δήλωσης Ηλεκτρολόγου Εγκαταστάτη (ΥΔΕ) ",
+   "org": "Γ. ΠΑΝΑΡΚΑΔΙΚΟ ΝΟΣ. ΤΡΙΠΟΛΗΣ «Η ΕΥΑΓΓΕΛΙΣΤΡΙΑ»",
+   "date": "2026-12-27",
+   "url": "https://diavgeia.gov.gr/doc/ΡΡΕΔ469Η2Π-ΤΛΘ",
+   "ref": "ΡΡΕΔ469Η2Π-ΤΛΘ",
+   "matched": [
+    "ΥΔΕ"
+   ],
+   "first_seen": "2026-12-28T12:30:33+00:00"
+  },
   {
    "id": "kimdis:auction:26AWRD020535632",
    "source": "ΚΗΜΔΗΣ",
