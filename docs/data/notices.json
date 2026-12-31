@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T11:36:53+00:00",
+ "generated": "2026-12-31T15:24:43+00:00",
  "keywords": [
   "ΠΕΑ",
   "ενεργειακ* πιστοποιητικ*",
@@ -14,7 +14,7 @@
    "ok": false,
    "count": 1,
    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "fetched": 186,
+   "fetched": 136,
    "terms": {
     "notice/ΠΕΑ": {
      "pages": 2,
@@ -39,15 +39,9 @@
      "pages": 0
     },
     "notice/ΥΔΕ": {
-     "pages": 2,
+     "pages": 1,
      "first": "2026-12-29",
-     "last": "2026-07-28"
-    },
-    "notice/υπεύθυνη δήλωση ηλεκτρολόγου": {
-     "pages": 0
-    },
-    "notice/υπεύθυνες δηλώσεις ηλεκτρολόγου": {
-     "pages": 0
+     "last": "2026-10-30"
     }
    },
    "sample": "{\"title\": \"Προμήθεια ηλεκτρολογικού υλικού για τις ανάγκες των εγκαταστάσεων του ΠΕΑΚ ΠΑΤΡΑΣ\", \"referenceNumber\": \"26PROC020561233\", \"signedDate\": \"2026-10-21T00:00:00\", \"publishedDate\": null, \"finalSubmissionDate\": \"2026-10-30T00:00:00\", \"submissionDate\": \"2026-12-29T21:52:09.566\", \"lastUpdateDate\": null, \"cancelled\": false, \"cancellationDate\": null, \"cancellationType\": null, \"cancellationReason\": null, \"cancellationADA\": null, \"amendPreviousNotice\": false, \"amendedNoticeADAM\": null, \"frameworkAgreementNoticeADAM\": null, \"protocolNumber\": \"990\", \"authorEmail\": null, \"aaht\": \"1020.E00763.0001\", \"biddingWebsite\": null, \"organizationVatNumber\": \"099517192\", \"greekOrganizationVatNumber\": null, ",
@@ -138,13 +132,13 @@
     "Πρόσκληση υποβολής προσφορών για την ανάθεση της υπηρεσίας φύλαξης του σκάφους (όταν το σκάφος δεν ε",
     "ΠΑΡΟΧΗ ΥΠΗΡΕΣΙΩΝ ΣΥΜΒΟΥΛΕΥΤΙΚΗΣ ΥΠΟΣΤΗΡΙΞΗΣ ΓΙΑ ΤΟΝ ΣΧΕΔΙΑΣΜΟ, ΣΥΝΤΟΝΙΣΜΟ ΚΑΙ ΤΗ ΔΙΑΜΟΡΦΩΣΗ ΣΤΡΑΤΗΓΙ"
    ],
-   "not_found": 5
+   "not_found": 4
   },
   {
    "name": "Διαύγεια",
    "ok": true,
    "count": 6,
-   "fetched": 147,
+   "fetched": 152,
    "sample": "{\"protocolNumber\": \"7631\", \"adam\": null, \"subject\": \"Προμήθεια γλυκισμάτων κατά τη διάρκεια των εορτών των Χριστουγέννων & Πρωτοχρονιάς 2026-2027.. δομές του Νομού &\\nπρομήθεια γλυκισμάτων & κερασμάτων για την κάλυψη επισκέψεων στο Γραφείο Αντιπεριφερειάρχη ΠΕΑ..συνατήσεων εργασίας &\\nτηλεδιασκέψεων.\", \"issueDate\": 1798588800000, \"organizationId\": \"5012\", \"signerIds\": [\"100066289\"], \"unitIds\": [\"80276\"], \"decisionTypeId\": \"Β.2.2\", \"thematicCategoryIds\": [\"20\"], \"extraFieldValues\": {\"org\": {\"afm\": \"998037420\", \"afmType\": \"EL\", \"enterName\": false, \"name\": \"ΠΕΡΙΦΕΡΕΙΑ ΠΕΛΟΠΟΝΝΗΣΟΥ\"}, \"skipVatReason\": null, \"sponsor\": [{\"sponsorAFMName\": {\"afm\": \"046325162\", \"afmType\": \"EL\", \"afmCountry\": \"EL\", ",
    "keys": [
     "protocolNumber",
